@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Steinert, Martin": {
+      "orcid": "0000-0002-8366-0201"
+    },
+    "Goudswaard, Mark": {
+      "orcid": "0000-0002-7413-8323"
+    },
+    "Dybvik, Henrikke": {
+      "orcid": "0000-0003-1076-9684"
+    },
+    "Aalto, Pasi": {
+      "orcid": "0000-0001-7739-1888"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/yjr62",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000662",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "LeoCad experiment (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "480 MB (29 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks. It was collected to investigate cognitive differences between physical and digital prototyping methods. Recordings were acquired with a NIRx continuous-wave system at 760 and 850 nm and are provided in BIDS-NIRS format with SNIRF files and event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) while designers carried out design tasks with physical and digital (LeoCad) prototyping. Raw CW intensity SNIRF recordings were converted to BIDS without filtering or resampling, with events stored per run.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "prototyping"
+    },
+    {
+      "term": "design cognition"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "designers"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "4047e9b9171fa8fc3ca83aa69391fe7f5338ef415ce650ad361bd0734a533841"
+}
