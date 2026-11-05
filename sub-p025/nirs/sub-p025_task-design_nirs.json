@@ -1,0 +1,10 @@
+{
+  "TaskName": "design",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 56,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 2933.88,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}

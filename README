@@ -1,0 +1,59 @@
+# LeoCad experiment (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This project concerns an fNIRS experiment investigating cognitive differences between physical and digital prototyping methods in designers (N=25) engaged in open and constrained design
+
+## Source
+
+- Repository: osf (osf:yjr62)
+- Dataset DOI: https://doi.org/10.17605/osf.io/yjr62
+- URL: https://osf.io/yjr62
+- Creators (repository metadata): Steinert, Martin; Goudswaard, Mark; Dybvik, Henrikke; Aalto, Pasi
+- Publication year: 2023
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 28 of 28 selected (snirf files in the release); subjects: 28; total duration: 23.503 h.
+- fNIRS recording files found by the census, by format: {'snirf': 28, 'nirs': 28, 'nirx': 28}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 70, 'log': 54, 'ldr': 53, 'psydat': 41, 'mat': 31, 'nirs': 29, 'wl1': 29, 'wl2': 29, 'roh': 29, 'hdr': 29, 'tri': 27, 'acc': 25, 'png': 18, 'tif': 12, 'xlsx': 4, 'numbers': 4, 'psyexp': 2, 'xls': 2, 'm': 1, 'ipynb': 1}. They stay available from the source repository.
+- PsychoPy logs (csv/psydat/log) and LeoCad model files (.ldr) are keyed by the source participant codes, which this copy replaces by p### labels; they remain available from the source repository.
+- Tasks (BIDS task labels): design.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1568}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 28 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+- Each recording folder carries its own participant code (28 codes after excluding one test recording); the source description reports N=25 and the release does not list which participants were excluded from analysis.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 28 of 28 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 208 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 1; 4; 3; 2.
+
+## Known gaps
+
+- no associated paper identified.
+- one 47.6 s test recording without events, labelled by the authors for deletion, was not converted.
+- four runs are short or partial: one of 374 s without events, and three with 3, 7 and 6 of the 8 markers the other runs carry.
+- event durations (10 s for every marker) are the values stored by the NIRx SNIRF export; the meaning of trigger codes 1-4 and of the two markers per code is not documented in the release.
+
