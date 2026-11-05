@@ -57,3 +57,8 @@ This project concerns an fNIRS experiment investigating cognitive differences be
 - four runs are short or partial: one of 374 s without events, and three with 3, 7 and 6 of the 8 markers the other runs carry.
 - event durations (10 s for every marker) are the values stored by the NIRx SNIRF export; the meaning of trigger codes 1-4 and of the two markers per code is not documented in the release.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_yjr62/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.

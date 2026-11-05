@@ -1,0 +1,722 @@
+{
+ "id": "osf_yjr62",
+ "n_files": 28,
+ "checked": 28,
+ "files": [
+  {
+   "file": "sub-p001/nirs/sub-p001_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 39003,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20046142500000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p002/nirs/sub-p002_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 31498,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32989135999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p003/nirs/sub-p003_task-design_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-p003_task-design.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/"
+   ],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 3805,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.226551385
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p004/nirs/sub-p004_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 30968,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2340047
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p005/nirs/sub-p005_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 15644,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29752429999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p006/nirs/sub-p006_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 31086,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26155736
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p007/nirs/sub-p007_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.17252604166667,
+   "n_times": 34988,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.20013535500000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p008/nirs/sub-p008_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 32008,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2873221
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p009/nirs/sub-p009_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 40969,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25503115
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p010/nirs/sub-p010_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.17252604166667,
+   "n_times": 27041,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10371248
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p011/nirs/sub-p011_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666664,
+   "n_times": 40200,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.40068289
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p012/nirs/sub-p012_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 31049,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.242625015
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p013/nirs/sub-p013_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 29096,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.365912255
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p014/nirs/sub-p014_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 36833,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.14467764
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p015/nirs/sub-p015_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666664,
+   "n_times": 32493,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33643492
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p016/nirs/sub-p016_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 32639,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13126986000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p017/nirs/sub-p017_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 24175,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33376518
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p018/nirs/sub-p018_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666664,
+   "n_times": 39987,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17991635
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p019/nirs/sub-p019_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 32579,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.365666395
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p020/nirs/sub-p020_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 36143,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19261082
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p021/nirs/sub-p021_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 18795,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 6,
+   "annotations": 6,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.422606045
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p022/nirs/sub-p022_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 26123,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33145825
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p023/nirs/sub-p023_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 33374,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22232035
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p024/nirs/sub-p024_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 28183,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24701262
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p025/nirs/sub-p025_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 29845,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.328694405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p026/nirs/sub-p026_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 29967,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31216751
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p027/nirs/sub-p027_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666668,
+   "n_times": 41534,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32746701500000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-p028/nirs/sub-p028_task-design_nirs.snirf",
+   "warnings": [],
+   "n_ch": 56,
+   "types": {
+    "fnirs_cw_amplitude": 56
+   },
+   "n_fnirs": 56,
+   "sfreq": 10.172526041666666,
+   "n_times": 30672,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15007642
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1568
+ },
+ "sfreqs": [
+  10.172526041666664,
+  10.172526041666666,
+  10.172526041666668,
+  10.17252604166667
+ ],
+ "annotations_total": 208,
+ "verdict": "LOAD_OK",
+ "seconds": 14.8
+}
