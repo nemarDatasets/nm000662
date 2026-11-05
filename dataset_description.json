@@ -1,5 +1,5 @@
 {
-  "Name": "LeoCad experiment (fNIRS)",
+  "Name": "fNIRS during a LeoCAD building task (Steinert et al. 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

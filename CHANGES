@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/osf_yjr62/ unchanged (243 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS during a LeoCAD building task (Steinert et al. 2023)" (was "LeoCad experiment (fNIRS)").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (243 files, 2,017,668,275 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot e51079b965, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
