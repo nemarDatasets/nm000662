@@ -1,0 +1,106 @@
+{
+ "nm": "nm000662",
+ "written_utc": "2026-11-08T17:02:30Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000662",
+  "branch": "main",
+  "sha": "9ee3739928e27a948824fd7e64013d953381c452",
+  "commit_date": "2026-11-05T18:54:56+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:49:42Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.17605/osf.io/yjr62",
+  "title": "LeoCad experiment",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fyjr62",
+  "indexed_text": "text/nm000662__9.txt",
+  "kind": "repository-record",
+  "first_author": "Steinert, Martin",
+  "year": 2023,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+  "plain_text": "text/nm000662.txt",
+  "meta": "text/nm000662.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "OSF project yjr62 'LeoCad experiment' (the release itself; no paper fetched)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.17605/osf.io/yjr62",
+    "quote": "Publisher: OSF; publication year 2023; DOI 10.17605/osf.io/yjr62",
+    "location": "record",
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fyjr62 [repository record (DataCite / repository API); paper doi:10.17605/osf.io/yjr62; record, paragraph 2 of text/nm000662__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "designers (N=25)",
+    "deposit": "28 sub-* folders, 28 snirf (release has 28 participant codes)",
+    "quote": "investigating cognitive differences between physical and digital prototyping methods in designers (N=25)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fyjr62 [repository record (DataCite / repository API); paper doi:10.17605/osf.io/yjr62; record > description (Abstract), paragraph 4 of text/nm000662__9.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "open and constrained design tasks, physical vs digital (LeoCAD) prototyping",
+    "deposit": "TaskName design",
+    "quote": "in designers (N=25) engaged in open and constrained design tasks",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fyjr62 [repository record (DataCite / repository API); paper doi:10.17605/osf.io/yjr62; record > description (Abstract), paragraph 4 of text/nm000662__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "OSF creators Steinert, Goudswaard, Dybvik, Aalto",
+    "deposit": "same author list"
+   },
+   {
+    "what": "dates",
+    "paper": "OSF record 2023",
+    "deposit": "Name '(Steinert et al. 2023)'"
+   }
+  ],
+  "note": "only the OSF record (k 9); one-sentence description"
+ },
+ "fields": [
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 28,
+    "file": "sub-* folders (28); participants.tsv rows 28"
+   },
+   "paper": {
+    "value": 25,
+    "quote": "investigating cognitive differences between physical and digital prototyping methods in designers (N=25)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.17605%2Fosf.io%2Fyjr62 [repository record (DataCite / repository API); paper doi:10.17605/osf.io/yjr62; record > description (Abstract), paragraph 4 of text/nm000662__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "the release holds 28 participant codes; which 3 were excluded is not stated"
+  }
+ ],
+ "ethics": {
+  "committee": null,
+  "protocol_number": null,
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS during a LeoCAD building task (Steinert et al. 2023)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
