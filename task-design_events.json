@@ -8,7 +8,13 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "open design task, physical prototyping (open_phys)",
+      "2": "constrained design task, physical prototyping (const_phys)",
+      "3": "open design task, digital prototyping (open_dig)",
+      "4": "constrained design task, digital prototyping (const_dig)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
