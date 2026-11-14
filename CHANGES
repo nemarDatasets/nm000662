@@ -1,3 +1,7 @@
+1.0.7
+  - Name changed to "fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)" (was "fNIRS during a LeoCAD building task (Steinert et al. 2023)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+
 1.0.6
   - 1 source archive replaced by a reviewed masked copy: participant names in 10 cells of 1 workbook replaced by document-local codes (no subject mapping); all other content unchanged.
   - The superseded object stays stored and is listed for deletion.

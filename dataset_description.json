@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during a LeoCAD building task (Steinert et al. 2023)",
+  "Name": "fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -17,7 +17,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "e51079b965",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000662/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
