@@ -1,3 +1,7 @@
+1.0.6
+  - 1 source archive replaced by a reviewed masked copy: participant names in 10 cells of 1 workbook replaced by document-local codes (no subject mapping); all other content unchanged.
+  - The superseded object stays stored and is listed for deletion.
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
