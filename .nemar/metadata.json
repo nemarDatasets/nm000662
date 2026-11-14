@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during a LeoCAD building task (Steinert et al. 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers engaged in open and constrained design tasks using physical and digital prototyping, with LeoCAD building as the digital task. It investigates cognitive differences between prototyping methods. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release, with NIRx continuous-wave recordings at 760 and 850 nm from 28 recordings and event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm during a design task. Raw SNIRF files were converted to BIDS-NIRS with signals unchanged, and event markers were exported to events.tsv per run.",
+  "title": "fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers engaged in open and constrained design tasks using either physical or digital (LeoCAD) prototyping. It investigates cognitive differences between prototyping methods. Data were recorded with a NIRx system at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) format, and include 28 recordings with event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) while designers performed open and constrained design tasks with physical or LeoCAD digital prototyping. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling, and event markers were stored per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "prototyping"
     },
     {
       "term": "design cognition"
     },
     {
-      "term": "prototyping"
-    },
-    {
       "term": "LeoCAD"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "motion"
+    },
+    {
+      "term": "designers"
     }
   ],
   "related_identifiers": [
@@ -65,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.35 GB (246 files)"
+    "2.35 GB (247 files)"
   ],
   "formats": [
     ".csv",
@@ -88,5 +86,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "9aebe897da82bd6cca5200f3394fb0830b966f569e95b331dd1fb5c06717a642"
+  "source_hash": "9ff908b9fa8d3d93edb536de98966dbd76155fa58088775011cb0b41f04f65e3"
 }
