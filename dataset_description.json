@@ -11,7 +11,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17605/osf.io/yjr62",
-    "https://osf.io/yjr62"
+    "https://osf.io/yjr62",
+    "https://doi.org/10.1017/pds.2024.97"
   ],
   "GeneratedBy": [
     {
@@ -27,5 +28,8 @@
       "URL": "https://osf.io/yjr62"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "EthicsApprovals": [
+    "University of Bristol Research Ethics Committee (reference 14498)"
+  ]
 }
