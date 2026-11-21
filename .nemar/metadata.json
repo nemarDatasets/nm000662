@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers engaged in open and constrained design tasks using either physical or digital (LeoCAD) prototyping. It investigates cognitive differences between prototyping methods. Data were recorded with a NIRx system at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) format, and include 28 recordings with event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) while designers performed open and constrained design tasks with physical or LeoCAD digital prototyping. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling, and event markers were stored per run.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks using either physical prototyping or digital LeoCAD prototyping. It was collected to investigate cognitive differences between physical and digital prototyping methods. The data are NIRx continuous-wave recordings (760 and 850 nm) converted to BIDS-NIRS (SNIRF) from 28 participant recordings, with event markers for the design task.",
+  "methods_description": "NIRx continuous-wave fNIRS (760 and 850 nm wavelengths) was recorded from designers during open and constrained design tasks, using physical or digital (LeoCAD) prototyping. Raw intensity data were stored in SNIRF files with 10 s event markers (trigger codes 1-4) and MNI/template optode positions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,19 +25,19 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "prototyping"
     },
     {
       "term": "design cognition"
     },
     {
-      "term": "LeoCAD"
-    },
-    {
       "term": "motion"
     },
     {
-      "term": "designers"
+      "term": "LeoCAD"
     }
   ],
   "related_identifiers": [
@@ -63,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.35 GB (247 files)"
+    "3.98 GB (250 files)"
   ],
   "formats": [
     ".csv",
@@ -86,5 +86,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "9ff908b9fa8d3d93edb536de98966dbd76155fa58088775011cb0b41f04f65e3"
+  "source_hash": "884681ecf95639e05ce0a8ef6a1939a7c1289c74ffef2971b6323c5dc15fb852"
 }
