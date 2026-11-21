@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)",
+  "Name": "LeoCad experiment (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
