@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "LeoCad experiment (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers engaged in open and constrained design tasks. The tasks compared physical prototyping with digital prototyping in LeoCAD, to investigate cognitive differences between the two methods. Recordings were acquired with a NIRx system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF) with event markers.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) while designers performed a design task using physical or digital (LeoCAD) prototyping. Raw CW intensity data were converted to SNIRF/BIDS without filtering or resampling. Event markers (trigger codes 1-4) were retained from the NIRx export.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks using either physical or digital (LeoCAD) prototyping. It was collected to investigate differences in brain activity between prototyping methods. Data are provided in BIDS-NIRS format as SNIRF files from 28 recorded participants, acquired with a NIRx system at 760 and 850 nm. Note: the source description reports N=25 designers, whereas the release contains 28 participant codes; which participants were excluded from analysis is not stated, and all recordings were kept as released.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm while designers carried out open and constrained design tasks with physical or LeoCAD digital prototyping. Raw CW intensity data were converted to SNIRF/BIDS-NIRS without filtering or resampling, with stimulus events stored per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "prototyping"
     },
     {
       "term": "design cognition"
     },
     {
+      "term": "designers"
+    },
+    {
       "term": "LeoCAD"
     },
     {
-      "term": "designers"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -56,6 +56,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000662",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1017/pds.2024.97",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -86,7 +91,8 @@
     ".tsv",
     ".txt",
     ".xlsx",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "be8129de8f1e43ff4e6501088511003c31e87daa9170da39c6afecba2407941c"
+  "source_hash": "47f27b3e5cc8e9bfd865b5a71017061054925d88a24dbf8c63e6ecb1aa69b0d2"
 }
