@@ -1,4 +1,4 @@
-# fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)
+# LeoCad experiment (fNIRS)
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 

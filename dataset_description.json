@@ -31,5 +31,6 @@
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
   "EthicsApprovals": [
     "University of Bristol Research Ethics Committee (reference 14498)"
-  ]
+  ],
+  "Version": "1.0.9"
 }
