@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks using physical and digital (LeoCAD) prototyping. The dataset investigates differences in brain activity between prototyping methods. Data were recorded with a NIRx system (760 and 850 nm) and converted to BIDS-NIRS in SNIRF format, covering 28 recordings with 208 events. The source description reports 25 designers, while the release contains 28 participant codes; which participants were excluded from the original analysis is not stated, and all recordings were kept as released.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm while designers completed open and constrained design tasks with physical or digital (LeoCAD) prototyping. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling, with event markers stored in events.tsv.",
+  "description": "This dataset contains fNIRS recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It was collected to investigate differences in brain activity between the two prototyping approaches. Data were recorded with a NIRx device at 760 and 850 nm and converted to BIDS-NIRS (SNIRF) from the public OSF release. The source description reports N=25 designers, while the release contains 28 participant recordings (which participants were excluded from analysis is not stated); all 28 were converted.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system at two wavelengths (760 and 850 nm) while designers carried out design tasks using physical or digital LeoCAD prototyping. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling. Event markers (208 across all runs) come from the NIRx SNIRF export.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,7 +36,7 @@
       "term": "prototyping"
     },
     {
-      "term": "engineering design"
+      "term": "designers"
     },
     {
       "term": "SNIRF"
