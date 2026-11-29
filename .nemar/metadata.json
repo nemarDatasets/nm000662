@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "LeoCad experiment (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks using either physical or digital (LeoCAD) prototyping. It was collected to investigate differences in brain activity between prototyping methods. Data are provided in BIDS-NIRS format as SNIRF files from 28 recorded participants, acquired with a NIRx system at 760 and 850 nm. Note: the source description reports N=25 designers, whereas the release contains 28 participant codes; which participants were excluded from analysis is not stated, and all recordings were kept as released.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm while designers carried out open and constrained design tasks with physical or LeoCAD digital prototyping. Raw CW intensity data were converted to SNIRF/BIDS-NIRS without filtering or resampling, with stimulus events stored per run.",
+  "description": "This dataset contains fNIRS recordings from designers engaged in open and constrained design tasks, comparing physical and digital (LeoCAD) prototyping. Data were acquired with a NIRx continuous-wave system at 760 and 850 nm and converted to BIDS-NIRS in SNIRF format. It includes 28 participant recordings with event markers and optode positions, supporting investigation of cognitive differences between prototyping methods. Note: the source repository description reports N=25 designers, whereas the release contains 28 participant recordings; the release does not state which participants were excluded from analysis, and all recordings were kept as released.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device (wavelengths 760 and 850 nm) while designers performed open and constrained design tasks using physical or digital LeoCAD prototyping. Raw SNIRF files were converted to BIDS without filtering, resampling or rescaling. Events are stored per run in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "prototyping"
-    },
-    {
       "term": "design cognition"
     },
     {
-      "term": "designers"
+      "term": "prototyping"
     },
     {
-      "term": "LeoCAD"
+      "term": "physical vs digital prototyping"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "design tasks"
     }
   ],
   "related_identifiers": [
@@ -94,5 +94,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "47f27b3e5cc8e9bfd865b5a71017061054925d88a24dbf8c63e6ecb1aa69b0d2"
+  "source_hash": "dce5f87e60bd028cbb5e9573749c10d8698fda09e7b10cce9f0faf81a4f18f52"
 }
