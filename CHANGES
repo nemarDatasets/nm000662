@@ -1,3 +1,13 @@
+1.0.12 2026-11-29
+  - sourcedata/osf_yjr62/data/fnirs/fnirs.zip: rewritten; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
+1.0.11 2026-11-29
+  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/Omission list.xlsx (1 sheet); sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/fNIRS-PsychoPy participant check.xlsx (1 sheet); sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/results.xlsx (1 sheet).
+  - Removed Apple Numbers/legacy Excel files with no text reader (analysis summaries of the upstream release): sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/Demographics_summary.numbers; sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/Omission list.numbers; sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/fNIRS-PsychoPy participant check.numbers; sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/results.numbers.
+  - sourcedata/osf_yjr62/experiment code/PsychoPy.zip: rewritten; 3 spreadsheet entries replaced by .tsv text (xlsx) or removed (numbers/xls). Other entries unchanged.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10 2026-11-29
   - Name set to the upstream title "LeoCad experiment" (it was "LeoCad experiment (fNIRS)").
   - SNIRF metadata scrubbed in 28 BIDS recording(s): MeasurementDate set to 1 January of the recording year (57 tag(s) over tree and archives). Signal data unchanged.
