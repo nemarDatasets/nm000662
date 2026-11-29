@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment",
-  "description": "An fNIRS dataset investigating cognitive differences between physical and digital (LeoCAD) prototyping in designers performing open and constrained design tasks. It contains continuous-wave NIRx recordings (760 and 850 nm) from 28 participant recordings, converted to BIDS-NIRS in SNIRF format, with event markers for the design task. The source report describes N=25 designers.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRx device at 760 and 850 nm while designers completed open and constrained design tasks using physical and digital (LeoCAD) prototyping. Raw SNIRF files were converted to BIDS without filtering or resampling; optode positions were kept as stored in the source files.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It was collected to investigate differences in brain activity between the two prototyping approaches. The data are provided in BIDS-NIRS format (SNIRF) with continuous-wave intensity signals from a NIRx device at 760 and 850 nm.",
+  "methods_description": "fNIRS recordings were acquired with a NIRx continuous-wave system (760 and 850 nm) while designers carried out design tasks using physical or digital LeoCAD prototyping. Raw SNIRF files were converted to BIDS-NIRS, with events derived from stimulus markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "design cognition"
     },
     {
       "term": "prototyping"
     },
     {
-      "term": "engineering design"
+      "term": "LeoCAD"
     },
     {
-      "term": "SNIRF"
+      "term": "brain activity"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,5 +90,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "1a10c9bc67b4cb3895f3ac48057fa0741b680dca790775fb1e815d069b01bc7e"
+  "source_hash": "e5dd9eafc5c4bc1d4e295cafb6492c24ae867175c5e72afaea3f0949a235c5f6"
 }
