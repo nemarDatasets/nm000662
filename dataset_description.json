@@ -1,5 +1,5 @@
 {
-  "Name": "LeoCad experiment (fNIRS)",
+  "Name": "LeoCad experiment",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -32,5 +32,5 @@
   "EthicsApprovals": [
     "University of Bristol Research Ethics Committee (reference 14498)"
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }
