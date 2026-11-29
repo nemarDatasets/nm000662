@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks using physical and digital (LeoCAD) prototyping. It was collected to investigate cognitive differences in brain activity between the two prototyping methods. Data are NIRx continuous-wave recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF) with event markers for the design task.",
-  "methods_description": "fNIRS was recorded with a NIRx device (continuous-wave, 760 and 850 nm) while designers performed a design task with physical or digital (LeoCAD) prototyping. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling; optode positions were kept as stored in the source files, and events were stored per run.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It investigates cognitive differences in brain activity between the two prototyping approaches. Recordings were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF). The release contains 28 participant recordings with event markers. The source description reports N=25 designers, and the release does not state which participants were excluded from analysis, so the 28 recordings are all kept as released.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm while designers carried out open and constrained design tasks using physical or digital (LeoCAD) prototyping. The released SNIRF files were converted to BIDS without filtering, resampling, or rescaling, and stimulus markers were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "design cognition"
@@ -36,16 +34,10 @@
       "term": "prototyping"
     },
     {
-      "term": "engineering design"
+      "term": "LeoCAD"
     },
     {
       "term": "BIDS-NIRS"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "creativity"
     }
   ],
   "related_identifiers": [
@@ -76,7 +68,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.98 GB (250 files)"
+    "6.12 GB (280 files)"
   ],
   "formats": [
     ".csv",
