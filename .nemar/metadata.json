@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It investigates cognitive differences in brain activity between the two prototyping approaches. Recordings were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF). The release contains 28 participant recordings with event markers. The source description reports N=25 designers, and the release does not state which participants were excluded from analysis, so the 28 recordings are all kept as released.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm while designers carried out open and constrained design tasks using physical or digital (LeoCAD) prototyping. The released SNIRF files were converted to BIDS without filtering, resampling, or rescaling, and stimulus markers were stored as events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks using physical and digital (LeoCAD) prototyping. It was collected to investigate differences in brain activity between the two prototyping methods. The data were recorded with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF) format, with 28 participant recordings and event markers for the design task. A related publication (Dybvik et al., 2024, doi:10.1017/pds.2024.97) investigates the same topic and shares an author with this dataset; the depositor has not confirmed that it describes this exact release, so it is listed as a related reference. Note that the source description reports N=25 designers, whereas the release contains 28 participant recordings; the release does not state which participants were excluded from analysis.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) while designers carried out open and constrained design tasks with physical or digital (LeoCAD) prototyping. Raw CW intensity data were converted to SNIRF without filtering or resampling. Event markers (10 s duration) were stored in per-run events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "design cognition"
@@ -37,7 +39,7 @@
       "term": "LeoCAD"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -59,7 +61,7 @@
     {
       "identifier": "10.1017/pds.2024.97",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
