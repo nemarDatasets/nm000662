@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It was collected to investigate differences in brain activity between the two prototyping approaches. The data are provided in BIDS-NIRS format (SNIRF) with continuous-wave intensity signals from a NIRx device at 760 and 850 nm.",
-  "methods_description": "fNIRS recordings were acquired with a NIRx continuous-wave system (760 and 850 nm) while designers carried out design tasks using physical or digital LeoCAD prototyping. Raw SNIRF files were converted to BIDS-NIRS, with events derived from stimulus markers.",
+  "title": "LeoCad experiment (Steinert et al., 2023)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It was collected to investigate cognitive and brain-activity differences between the two prototyping approaches. The release is a BIDS-NIRS conversion of the public OSF data, with raw continuous-wave intensity recordings from 28 participant folders acquired on a NIRx device at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system at 760 and 850 nm while designers carried out design tasks, with stimulus markers stored in SNIRF files. Designers worked with physical and digital (LeoCAD) prototyping in open and constrained tasks. Original SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,16 @@
       "term": "fNIRS"
     },
     {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
       "term": "design cognition"
     },
     {
       "term": "prototyping"
     },
     {
-      "term": "LeoCAD"
-    },
-    {
-      "term": "brain activity"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "engineering design"
     }
   ],
   "related_identifiers": [
@@ -61,7 +56,7 @@
     {
       "identifier": "10.1017/pds.2024.97",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -90,5 +85,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e5dd9eafc5c4bc1d4e295cafb6492c24ae867175c5e72afaea3f0949a235c5f6"
+  "source_hash": "bc05e0b6f40b3eb6e0c41ada26342991a1c33b50150b1bb8e0fbe2fe38089afe"
 }
