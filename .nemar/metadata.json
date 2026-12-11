@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment",
+  "title": "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping",
   "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from designers performing open and constrained design tasks with physical and digital (LeoCAD) prototyping methods. It investigates differences in brain activity between the two prototyping modes. The data are a BIDS-NIRS (SNIRF) conversion of the public OSF release, with 28 recordings acquired on a NIRx system at 760 and 850 nm.",
   "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system (wavelengths 760 and 850 nm, sampling rate about 10.17 Hz) while designers carried out open and constrained design tasks using physical or digital (LeoCAD) prototyping. Task markers (codes 1-4) were stored in the SNIRF files. The SNIRF files were converted to BIDS without filtering, resampling, or rescaling of the signals.",
   "license": "CC-BY-4.0",

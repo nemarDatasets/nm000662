@@ -1,94 +1,40 @@
-# LeoCad experiment
+# LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview and scope of this NEMAR deposit
 
-## Original description (repository metadata, shortened)
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62/). This BIDS-NIRS conversion includes all 28 raw fNIRS participant recordings (`task-design`, 56 channels across two wavelengths recorded on NIRx at 10.1725 Hz; `MeasurementDate` coarsened to `2023-01-01`). While the OSF overview notes N=25 analysed designers, all 28 raw recordings distributed in OSF `yjr62` are preserved here. Upstream ZIP archives (`fnirs.zip`, `PsychoPy.zip`), MATLAB group/stats objects (`GroupStats.mat`, `SubjStatsSS_original_samplingrate.mat`), timestamped PsychoPy CSV logs, and `sourcedata/subject_map.tsv` are omitted.
 
-This project concerns an fNIRS experiment investigating cognitive differences between physical and digital prototyping methods in designers (N=25) engaged in open and constrained design
+## Source and citation
 
+- **Source title**: LeoCad experiment
+- **Source dataset DOI**: https://doi.org/10.17605/osf.io/yjr62
+- **Source URL**: https://osf.io/yjr62/
+- **Pinned source version**: `2024-02-12`
+- **Creators (repository metadata)**: Steinert, Martin; Goudswaard, Mark; Dybvik, Henrikke; Aalto, Pasi
+- **Licence**: `CC-BY-4.0`
+- **How to cite**: Please cite Goudswaard, M., Dybvik, H., Aalto, P., & Steinert, M. (2024), Proceedings of the Design Society (https://doi.org/10.1017/pds.2024.97) and Steinert, M. et al. (2023), "LeoCad experiment" (OSF Version 2024-02-12, https://doi.org/10.17605/osf.io/yjr62).
 
-## Citation and contact
+## Dataset summary (measured at HEAD)
 
-Steinert, Martin, Goudswaard, Mark, Dybvik, Henrikke, Aalto, Pasi. "LeoCad experiment". https://osf.io/yjr62. This deposit is a signal-identical BIDS conversion of that release.
+- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
+- **Participants**: 28 (`participants.tsv` columns: `participant_id`)
+- **Participant count reconciliation**: The upstream OSF archive deposits 28 raw fNIRS participant recordings (all 28 converted here), whereas the OSF summary and DESIGN 2024 paper analyse N=25 to N=27 subsets after quality exclusions.
+- **SNIRF recordings**: 28 files (`23.50` hours total)
+- **BIDS task labels**: `n/a`
+- **Channels per recording**: 56 optical channels (2 wavelengths)
+- **Sampling frequency**: 10.1725 Hz
+- **Header acquisition dates (`MeasurementDate`)**: `2023-01-01` (coarsened so no day-level acquisition dates are retained)
 
-## Source
+## Licence and ethics
 
-- Repository: osf (osf:yjr62)
-- Dataset DOI: https://doi.org/10.17605/osf.io/yjr62
-- URL: https://osf.io/yjr62
-- Creators (repository metadata): Steinert, Martin; Goudswaard, Mark; Dybvik, Henrikke; Aalto, Pasi
-- Publication year: 2023
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
+- **Ethics**: Approved by the University of Bristol Research Ethics Committee (reference 14498; verbatim quote from Goudswaard et al. 2024, Proceedings of the Design Society).
 
+## Quality-control derivatives
 
-## Licence and ethics status (2026-12-01)
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: University of Bristol Research Ethics Committee (reference 14498).
+## Conversion and provenance notes
 
-
-## At a glance
-
-- 28 participant(s); 28 SNIRF recording(s); task(s): design; device (sidecar): NIRx Medizintechnik GmbH; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 28 of 28 selected (snirf files in the release); subjects: 28; total duration: 23.503 h.
-- fNIRS recording files found by the census, by format: {'snirf': 28, 'nirs': 28, 'nirx': 28}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 70, 'log': 54, 'ldr': 53, 'psydat': 41, 'mat': 31, 'nirs': 29, 'wl1': 29, 'wl2': 29, 'roh': 29, 'hdr': 29, 'tri': 27, 'acc': 25, 'png': 18, 'tif': 12, 'xlsx': 4, 'numbers': 4, 'psyexp': 2, 'xls': 2, 'm': 1, 'ipynb': 1}. They stay available from the source repository.
-- PsychoPy logs (csv/psydat/log) and LeoCad model files (.ldr) are keyed by the source participant codes, which this copy replaces by p### labels; they remain available from the source repository.
-- Tasks (BIDS task labels): design.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1568}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 28 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- Each recording folder carries its own participant code (28 codes after excluding one test recording); the source description reports N=25 and the release does not list which participants were excluded from analysis.
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 28 of 28 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (a) MNI / template 3D.
-
-## Events
-
-- 208 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census: 1; 4; 3; 2.
-
-## Known gaps
-
-- no associated paper identified.
-- one 47.6 s test recording without events, labelled by the authors for deletion, was not converted.
-- four runs are short or partial: one of 374 s without events, and three with 3, 7 and 6 of the 8 markers the other runs carry.
-- event durations (10 s for every marker) are the values stored by the NIRx SNIRF export; the meaning of trigger codes 1-4 and of the two markers per code is not documented in the release.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/osf_yjr62/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Steinert, Martin (first author) (2023). LeoCad experiment. https://doi.org/10.17605/osf.io/yjr62
-- Association with this dataset: no-paper (data statement: OSF project yjr62 'LeoCad experiment' (the release itself; no paper fetched) / deposit ReferencesAndLinks https://doi.org/10.17605/osf.io/yjr62; N: designers (N=25) / deposit 28 sub-* folders, 28 snirf (release has 28 participant codes); task: open and constrained design tasks, physical vs digital (LeoCAD) prototyping / deposit TaskName design; authors: OSF creators Steinert, Goudswaard, Dybvik, Aalto / deposit same author list; dates: OSF record 2023 / deposit Name '(Steinert et al. 2023)').
-- Checked against this deposit at commit 9ee3739928e2 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.17605_osf.io_yjr62.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (1): participants.n: deposit 28, repository record 25. The data were kept; see Known issues.
-
-## Known issues
-
-- Paper/report check, participants.n: the repository record states 25 (doi:10.17605/osf.io/yjr62, record > description (Abstract), paragraph 4); the deposited data show 28 (match note: the release holds 28 participant codes; which 3 were excluded is not stated). The data were kept as released (raw data are the reference).
+- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
+- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
