@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping",
-  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 28 participants performing design tasks with physical and digital CAD prototyping (LeoCad experiment). Each recording has 56 channels at two wavelengths, sampled at 10.1725 Hz, with event files for the design task. The release is derived from the public OSF deposit and accompanies a study comparing brain activity between physical and digital prototyping in open and constrained design tasks.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 56 channels at two wavelengths and a 10.1725 Hz sampling rate while participants carried out design tasks with physical and digital CAD prototyping. Raw recordings were converted to BIDS-NIRS (SNIRF) without filtering, resampling, or rescaling, and acquisition dates were coarsened to year-only precision.",
+  "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
+  "description": "A BIDS-NIRS (SNIRF) release of the LeoCad experiment, containing continuous-wave fNIRS recordings from 28 participants performing design tasks. The study investigates differences in brain activity between physical and digital prototyping in open and constrained design tasks. Recordings have 56 channels at two wavelengths, sampled at about 10.17 Hz, with event files included.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 56 optical channels at two wavelengths and a sampling frequency of 10.17 Hz while participants performed a design task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Ethical approval was granted by the University of Bristol Research Ethics Committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "prototyping"
-    },
-    {
-      "term": "computer-aided design"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "design cognition"
     },
     {
+      "term": "prototyping"
+    },
+    {
       "term": "SNIRF"
+    },
+    {
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -83,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e1ee9b2322c94f8f2eb86df7a00fff7ca2e6be50ac21e01437913a77e1a44bdb"
+  "source_hash": "a911b4348e0b351c584f35b033f27cebf9bd6d55998152e8725900996534af34"
 }
