@@ -1,4 +1,4 @@
-# NeuralReport Quality Control — LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping
+# NeuralReport Quality Control — LeoCad experiment (Steinert et al., 2023) (osf:yjr62)
 
 Automated signal quality and feasibility summary for `LeoCad experiment`.
 

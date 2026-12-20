@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026",
   "dataset_id": "nm000662_nrtest",
-  "dataset_title": "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping",
+  "dataset_title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

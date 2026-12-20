@@ -1,3 +1,6 @@
+1.0.18	2026-12-20
+  - Aligned Name and H1 with upstream OSF title ('LeoCad experiment (Steinert et al., 2023) (osf:yjr62)'), added rounded 10.17 Hz sampling rate alongside 10.1725 Hz in README, and bumped Version.
+
 1.0.17	2026-12-20
   - Sanitized code paths and internal workflow/person/agent references to neutral placeholders and wording.
   - Replaced the abridged LICENSE with the official byte-exact NEMAR CC-BY-4.0 publication text.

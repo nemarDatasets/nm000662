@@ -1,5 +1,5 @@
 {
-  "Name": "NeuralReport QC derivatives for LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping",
+  "Name": "NeuralReport QC derivatives for LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [
