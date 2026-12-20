@@ -1,5 +1,5 @@
 {
-  "Name": "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping",
+  "Name": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -33,5 +33,5 @@
   "EthicsApprovals": [
     "Ethical approval for the study was obtained from University of Bristol Research Ethics Committee, reference 14498."
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
