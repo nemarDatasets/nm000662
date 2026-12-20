@@ -56,7 +56,7 @@
   {
    "file": "sub-p003/nirs/sub-p003_task-design_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-p003_task-design.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/"
+    "Did not find any events.tsv associated with sub-p003_task-design.\n\nThe search strings were:\n<PATH_TO_DATA>"
    ],
    "n_ch": 56,
    "types": {

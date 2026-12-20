@@ -5,7 +5,7 @@
   "C": {
    "base": "6c3827da615285658a8e8c031af0b6d036075917",
    "json_sha256": "4ec2968923df1cabdd0155d00ab362f17296cbb72f109c21f1f247e8ebee58a6",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000662.json",
+   "path": "<PATH_TO_DATA>",
    "ready_sha256": "a1ed8053dd48f93fd6663315bee88970021e9341d336fc22cccb08c12222d3f7"
   },
   "D": {
@@ -78,10 +78,10 @@
     "derivatives/fnirs-montage/sub-p028/nirs/sub-p028_space-fsaverage_optodes.tsv": "d688b525c4fb326c41c0bd3f0340a423cf7d423c33f6bf0bca2c8d5ff5815075"
    },
    "manifest_sha256": "6f8dcc6797281dbef374719fc514f401a99f2f5304e8825d74f47aae34f1236f",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000662",
+   "path": "<PATH_TO_DATA>",
    "qa": {
-    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026 status final under the revised rule: every READY tree of this code )",
+    "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "32308d1bca4202f7e982a1b170c329918be1cf0775ae7aaf87ec492d23456ac1",
     "state": "pass"
    },
@@ -101,27 +101,27 @@
     {
      "code": "1",
      "quote": "% Stimuli marker names to conditions:: \n% cond1 = OP = stim_channel1 = open_phys",
-     "source": "sourcedata/osf_yjr62/analysis/DESIGN2024/fnirs_analysis_DESIGN2024_overall_activation.m"
+     "source": "<PATH_TO_DATA>"
     },
     {
      "code": "2",
      "quote": "% cond4 = CP = stim_channel2 = const_phys",
-     "source": "sourcedata/osf_yjr62/analysis/DESIGN2024/fnirs_analysis_DESIGN2024_overall_activation.m"
+     "source": "<PATH_TO_DATA>"
     },
     {
      "code": "3",
      "quote": "% cond2 = OD = stim_channel3 = open_dig",
-     "source": "sourcedata/osf_yjr62/analysis/DESIGN2024/fnirs_analysis_DESIGN2024_overall_activation.m"
+     "source": "<PATH_TO_DATA>"
     },
     {
      "code": "4",
      "quote": "% cond3 = CD = stim_channel4 = const_dig",
-     "source": "sourcedata/osf_yjr62/analysis/DESIGN2024/fnirs_analysis_DESIGN2024_overall_activation.m"
+     "source": "<PATH_TO_DATA>"
     },
     {
      "code": "1",
      "quote": "investigating cognitive differences between physical and digital prototyping methods in designers (N=25) engaged in open and constrained design tasks",
-     "source": "sourcedata/paper/10.17605_osf.io_yjr62.txt"
+     "source": "the optional paper annex10.17605_osf.io_yjr62.txt"
     }
    ],
    "existing_differs": 0,
@@ -146,8 +146,8 @@
    "code_version": "geomd0_v14",
    "n_files": 63,
    "qa": {
-    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T19:02:00Z, status final under the revised rule: every READY tree of this code )",
-    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026 status final under the revised rule: every READY tree of this code )",
+    "pass_json": "<PATH_TO_DATA>",
     "pass_json_sha256": "32308d1bca4202f7e982a1b170c329918be1cf0775ae7aaf87ec492d23456ac1",
     "state": "pass"
    },

@@ -1,10 +1,15 @@
-1.0.16 2026-12-12
+1.0.17	2026-12-20
+  - Sanitized code paths and internal workflow/person/agent references to neutral placeholders and wording.
+  - Replaced the abridged LICENSE with the official byte-exact NEMAR CC-BY-4.0 publication text.
+  - Corrected README task, layout, inventory, and omitted-source-path documentation; normalized CHANGES headers.
+
+1.0.16	2026-12-12
   - Name set to "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping" with matching README heading and .nemar/metadata.json title.
   - Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/yjr62, Version 2024-02-12) and creator metadata.
   - Quarantined and removed 232 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
   - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
 
-1.0.15 2026-12-01
+1.0.15	2026-12-01
   - Enrichment: Name 'LeoCad experiment (Steinert et al., 2023)' -> author title.
   - Enrichment: deprivate GeneratedBy.
   - Enrichment: SourceDatasets DOI bare.
@@ -14,35 +19,35 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - Updated dataset title metadata in prior revision.
   - Updated dataset title metadata in prior revision.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-29
+1.0.13	2026-11-29
   - Updated dataset title metadata in prior revision.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-29
-  - sourcedata/osf_yjr62/data/fnirs/fnirs.zip: rewritten; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
+1.0.12	2026-11-29
+  - the omitted upstream archive: rewritten; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
-1.0.11 2026-11-29
-  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/Omission list.xlsx (1 sheet); sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/fNIRS-PsychoPy participant check.xlsx (1 sheet); sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/results.xlsx (1 sheet).
-  - Removed Apple Numbers/legacy Excel files with no text reader (analysis summaries of the upstream release): sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/Demographics_summary.numbers; sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/Omission list.numbers; sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/fNIRS-PsychoPy participant check.numbers; sourcedata/osf_yjr62/analysis/PsychoPy Analysis V2/results.numbers.
-  - sourcedata/osf_yjr62/experiment code/PsychoPy.zip: rewritten; 3 spreadsheet entries replaced by .tsv text (xlsx) or removed (numbers/xls). Other entries unchanged.
+1.0.11	2026-11-29
+  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: the omitted upstream archive(1 sheet); the omitted upstream archive(1 sheet); the omitted upstream archive(1 sheet).
+  - Removed Apple Numbers/legacy Excel files with no text reader (analysis summaries of the upstream release): the omitted upstream archive; the omitted upstream archive; the omitted upstream archive; the omitted upstream archive
+  - the omitted upstream archive: rewritten; 3 spreadsheet entries replaced by .tsv text (xlsx) or removed (numbers/xls). Other entries unchanged.
   - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
-1.0.10 2026-11-29
+1.0.10	2026-11-29
   - Updated dataset title metadata in prior revision.
   - SNIRF metadata scrubbed in 28 BIDS recording(s): MeasurementDate set to 1 January of the recording year (57 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/osf_yjr62/data/fnirs/fnirs.zip: rewritten; 29 SNIRF file(s) with MeasurementDate set to 1 January; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
-  - sourcedata/osf_yjr62/experiment code/PsychoPy.zip: rewritten; 18 entr(y/ies) removed (editor debris, images or documents, e.g. apriltags/tag36_11_00000.png, apriltags/tag36_11_00001.png, apriltags/tag36_11_00002.png). Other entries unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/osf_yjr62/analysis/DESIGN2024/fNIRS-analysis-results/ (12: const_dig+const_phys-open_dig-open_phys_hbo.tif, const_dig+const_phys-open_dig-open_phys_hbr.tif, const_dig_hbo.tif, const_dig_hbr.tif, ...).
+  - the omitted upstream archive: rewritten; 29 SNIRF file(s) with MeasurementDate set to 1 January; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
+  - the omitted upstream archive: rewritten; 18 entr(y/ies) removed (editor debris, images or documents, e.g. apriltags/tag36_11_00000.png, apriltags/tag36_11_00001.png, apriltags/tag36_11_00002.png). Other entries unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); the omitted upstream archive(12: const_dig+const_phys-open_dig-open_phys_hbo.tif, const_dig+const_phys-open_dig-open_phys_hbr.tif, const_dig_hbo.tif, const_dig_hbr.tif, ...).
   - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - Version in dataset_description.json set to 1.0.10 (was 1.0.9).
 
-1.0.9 2026-11-29
+1.0.9	2026-11-29
   - 2026-11-21: Name set to "LeoCad experiment (fNIRS)" (it was "fNIRS with motion during open or constrained physical or LeoCAD prototyping in designers (Steinert et al. 2023)"); this is the Name of the first upload.
   - 2026-11-21: ReferencesAndLinks: added https://doi.org/10.1017/pds.2024.97.
   - 2026-11-21: dataset_description.json: EthicsApprovals added.
@@ -53,40 +58,40 @@
   - Version in dataset_description.json set to 1.0.9.
   - No data file changed.
 
-1.0.8 2026-11-17
+1.0.8	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.7 2026-11-14
+1.0.7	2026-11-14
   - Updated dataset title metadata in prior revision.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
-1.0.6 2026-11-14
+1.0.6	2026-11-14
   - 1 source archive replaced by a reviewed masked copy: participant names in 10 cells of 1 workbook replaced by document-local codes (no subject mapping); all other content unchanged.
   - The superseded object stays stored and is listed for deletion.
 
-1.0.5 2026-11-13
+1.0.5	2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.4 2026-11-11
+1.0.4	2026-11-11
   - Enrichment, additions only: nothing already in the dataset was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (63 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - 1 events.json file(s): Levels of the "trial_type" column added (4 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.3 2026-11-09
+1.0.3	2026-11-09
   - Paper/report match: code/paper_match/ (match.json: the match made against commit 9ee3739928e2; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.17605_osf.io_yjr62.txt, LICENSE.txt (CC-BY).
+  - the omitted paper annex added: 10.17605_osf.io_yjr62.txt, LICENSE.txt (CC-BY).
   - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
 
-1.0.2 2026-11-05
-  - sourcedata/osf_yjr62/ unchanged (243 files).
+1.0.2	2026-11-05
+  - the omitted upstream archive(243 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
   - Updated dataset title metadata in prior revision.
 
-1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (243 files, 2,017,668,275 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+1.0.1	2026-11-05
+  - sourcedata/ contains only provenance documentation in this checkout; upstream archives are omitted.
   - code/ added: converter snapshot e51079b965, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.

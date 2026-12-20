@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62/). This BIDS-NIRS conversion includes all 28 raw fNIRS participant recordings (`task-design`, 56 channels across two wavelengths recorded on NIRx at 10.1725 Hz; `MeasurementDate` coarsened to `2023-01-01`). While the OSF overview notes N=25 analysed designers, all 28 raw recordings distributed in OSF `yjr62` are preserved here. Upstream ZIP archives (`fnirs.zip`, `PsychoPy.zip`), MATLAB group/stats objects (`GroupStats.mat`, `SubjStatsSS_original_samplingrate.mat`), timestamped PsychoPy CSV logs, and `sourcedata/subject_map.tsv` are omitted.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62/). It contains all 28 raw fNIRS participant recordings with the `task-design` label, 56 channels per recording across two wavelengths, and a sampling frequency of 10.1725 Hz. Acquisition dates are coarsened to year-only precision. The upstream archives, analysis files, and participant crosswalk are omitted from this checkout; `sourcedata/` contains only its provenance README and source-licence notice.
 
 ## Source and citation
 
@@ -20,10 +20,10 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Participants**: 28 (`participants.tsv` columns: `participant_id`)
 - **Participant count reconciliation**: The upstream OSF archive deposits 28 raw fNIRS participant recordings (all 28 converted here), whereas the OSF summary and DESIGN 2024 paper analyse N=25 to N=27 subsets after quality exclusions.
 - **SNIRF recordings**: 28 files (`23.50` hours total)
-- **BIDS task labels**: `n/a`
+- **BIDS task labels**: `task-design` (28 recordings; event files are present)
 - **Channels per recording**: 56 optical channels (2 wavelengths)
 - **Sampling frequency**: 10.1725 Hz
-- **Header acquisition dates (`MeasurementDate`)**: `2023-01-01` (coarsened so no day-level acquisition dates are retained)
+- **Header acquisition dates**: year-only precision (no day-level acquisition dates are retained)
 
 ## Licence and ethics
 
@@ -38,3 +38,12 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
 - All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
+
+## Directory layout
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-design_events.json`, `README`, `CHANGES`, and `LICENSE`
+- `sub-p001/` through `sub-p028/`, each containing one `nirs/` directory with SNIRF, sidecar JSON, channels, events, optodes, and coordinate-system files
+- `code/`, containing conversion, processing, QC, review, and provenance scripts and reports
+- `derivatives/neuralreport/`, containing the QC report and its metadata
+- `derivatives/fnirs-montage/`, containing montage metadata and per-subject optode coordinates
+- `sourcedata/README` and `sourcedata/LICENCE-source.txt` only; no upstream archive or paper directory is included

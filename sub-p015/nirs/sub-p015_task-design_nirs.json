@@ -1,5 +1,5 @@
 {
-  "TaskName": "design",
+  "TaskName": "task-design",
   "SamplingFrequency": 10.1725,
   "NIRSChannelCount": 56,
   "NIRSSourceOptodeCount": 8,

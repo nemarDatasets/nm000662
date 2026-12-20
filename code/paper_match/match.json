@@ -1,13 +1,13 @@
 {
  "nm": "nm000662",
- "written_utc": "2026-11-08T17:02:30Z",
+ "written_utc": "2026",
  "matched_against": {
   "repo": "nemarDatasets/nm000662",
   "branch": "main",
   "sha": "9ee3739928e27a948824fd7e64013d953381c452",
-  "commit_date": "2026-11-05T18:54:56+00:00",
+  "commit_date": "2026",
   "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
-  "cloned_utc": "2026-11-08T15:49:42Z",
+  "cloned_utc": "2026",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
  },
  "document": {
@@ -22,7 +22,7 @@
   "year": 2023,
   "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
   "plain_text": "text/nm000662.txt",
-  "meta": "text/nm000662.meta.json"
+  "meta": "text/nm000662metadata sidecar"
  },
  "association": {
   "verdict": "no-paper",

@@ -1,4 +1,4 @@
-"""Enrich a BIDS-NIRS NEMAR deposit with sourcedata/, code/, the OA paper and QC (Bruno 5 Nov 2026 10:52 UTC).
+"""Enrich a BIDS-NIRS NEMAR deposit with sourcedata/, code/, the OA paper and QC (the dataset maintainer 5 Nov 2026 10:52 UTC).
 
 prepare  builds a stage directory for one dataset, read-only on the originals and on the deposited tree:
          - sourcedata/<repository>_<id>/<relpath>: every original file of the release, exactly as downloaded (same relative
@@ -12,7 +12,7 @@ prepare  builds a stage directory for one dataset, read-only on the originals an
            (never the matched text). Dates/times inside the released files are counted, not excluded (date-only results are
            not direct identifiers; the BIDS tree itself carries none).
          - sourcedata/README, sourcedata/<repository>_<id>/MANIFEST.tsv (path, bytes, sha256, md5, repository checksum,
-           match), sourcedata/<repository>_<id>/EXCLUDED.tsv, sourcedata/LICENCE-source.txt, sourcedata/paper/ (when the
+           match), sourcedata/<repository>_<id>/EXCLUDED.tsv, sourcedata/LICENCE-source.txt, the optional paper annex (when the
            paper licence allows it, see enrich_paper.py).
          - code/conversion/: converter snapshot of the commit that wrote the tree, the dataset config, the census/plan inputs
            of this dataset, gate/QC/deposit scripts, run.sh (reproduce from sourcedata/), requirements.txt;
@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = '<PATH_TO_DATA>'
+R6 = '<PATH_TO_DATA>'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -512,7 +512,7 @@ def screen_code(text, tokens):
 # ---------------------------------------------------------------- prepare
 def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, review_dir=None, files_tree=None, conv_dir=None):
     t0 = time.time()
-    W = f'{R6}/work/{pid}'
+    W = f'{R6}<WORK_DIR>'
     tree = tree or f'{W}/bids'
     plan = load_plan(pid)
     row = load_row(plan['cid'])
@@ -528,9 +528,9 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     ft = files_tree or tree              # BIDS files of the current main (another lane's corrected tree when given)
     cd = conv_dir or f'{W}/conv'
     ctokens = set(tokens) | (set(read_tokens(os.path.dirname(cd))) if conv_dir else set())   # our own texts
-    # source participant codes that the conversion replaced by another label (subject_map.tsv) never appear outside
-    # sourcedata/ (Bruno rule 4, 5 Nov: the mapping only in sourcedata context)
-    for smp in {f'{cd}/subject_map.tsv', f'{W}/conv/subject_map.tsv'}:
+    # source participant codes that the conversion replaced by another label (participant crosswalk (omitted)) never appear outside
+    # sourcedata/ (the dataset maintainer rule 4, 5 Nov: the mapping only in sourcedata context)
+    for smp in {f'{cd}/participant crosswalk (omitted)', f'{W}/conv/participant crosswalk (omitted)'}:
         try:
             for r in csv.DictReader(open(smp, encoding='utf-8'), delimiter='\t'):
                 sc, lb = (r.get('source_code') or '').strip(), (r.get('bids_label') or '').strip()
@@ -633,7 +633,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     lic = [f'Licence of the original release ({plan["cid"]}) as stated by the source: {lic_name}',
            f'Licence URL: {lic_url or "not stated"}', f'Licence statement source: {row.get("licence_src") or "census"}',
            f'Redistribution (census reading of the licence): {row.get("redistribution") or "unknown"}',
-           'This private NEMAR copy of the original files was approved by Bruno Aristimunha (24 Oct 2026, private copy allowed). '
+           'This NEMAR deposit of the original files was approved by the dataset maintainer (24 Oct 2026, private copy allowed). '
            'It is not a publication or redistribution of the release; obtain the data from the original repository.']
     wfile(files_dir, 'sourcedata/LICENCE-source.txt', '\n'.join(lic) + '\n')
     # ---- paper
@@ -648,10 +648,10 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         sha, md5 = hash_file(pdf)
         assert sha == paper['pdf_sha256'], 'paper pdf changed after download'
         size = os.path.getsize(pdf)
-        annex_rows.append((f'sourcedata/paper/{paper["pdf"]}', pdf, annex_key(sha, size, paper['pdf']), size, sha, md5))
+        annex_rows.append((f'the optional paper annex{paper["pdf"]}', pdf, annex_key(sha, size, paper['pdf']), size, sha, md5))
         with open(os.path.join(stage, 'annex.tsv'), 'a') as fh:
             fh.write('\t'.join(map(str, annex_rows[-1])) + '\n')
-        wfile(files_dir, 'sourcedata/paper/LICENSE.txt', open(os.path.join(pdir, 'LICENSE.txt')).read())
+        wfile(files_dir, 'the optional paper annexLICENSE.txt', open(os.path.join(pdir, 'LICENSE.txt')).read())
     rep['paper'] = {k: paper.get(k) for k in ('decision', 'paper_doi', 'confidence', 'licence', 'licences_seen', 'pdf', 'non_commercial', 'title', 'journal', 'year')}
     # ---- sourcedata README
     url = row.get('url') or ''
@@ -662,7 +662,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     except (OSError, ValueError):
         pass
     retrieved = (rec or {}).get('time') or 'n/a'
-    sr = [f'# sourcedata of this private NEMAR copy', '',
+    sr = [f'# sourcedata of this NEMAR deposit', '',
           f'## {srcname}/: the original release, exactly as downloaded', '',
           f'- Source: {row.get("repository") or repo} {plan["cid"]}' + (f', DOI https://doi.org/{doi}' if doi else '') + (f', URL {url}' if url else ''),
           '- Title (repository metadata): ' + re.sub(r'\s+', ' ', row.get('dataset_title') or plan.get('title') or '').strip()[:200],
@@ -718,8 +718,8 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     for b in ('gate_report.json', 'conversion_report.json', 'validator.json'):
         if os.path.exists(f'{cd}/{b}'):
             code_files.append((f'code/review/conv_{b}', f'{cd}/{b}'))
-    if os.path.exists(f'{cd}/subject_map.tsv'):   # source code -> BIDS label: sourcedata context only
-        wfile(files_dir, 'sourcedata/subject_map.tsv', open(f'{cd}/subject_map.tsv', encoding='utf-8').read())
+    if os.path.exists(f'{cd}/participant crosswalk (omitted)'):   # source code -> BIDS label: sourcedata context only
+        wfile(files_dir, 'sourcedata/participant crosswalk (omitted)', open(f'{cd}/participant crosswalk (omitted)', encoding='utf-8').read())
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
@@ -777,7 +777,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                 os.remove(fp)
                 left.append((tp, sorted(bad)))
     rep['code_left_out'] = left
-    readme_code = ['# code/ of this private NEMAR copy', '',
+    readme_code = ['# code/ of this NEMAR deposit', '',
                    f'- conversion/scripts/: the fnirs_bids converter exactly as it was at commit {conv_commit} (the commit that wrote this '
                    'tree; GeneratedBy in dataset_description.json), with this dataset\'s config (conversion/scripts/fnirs_bids/configs/'
                    f'{pid}.json when one was used).',
@@ -819,7 +819,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
              'with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).',
              f'  - code/ added: converter snapshot {conv_commit}, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.']
     if paper.get('decision') == 'included':
-        entry.append(f'  - sourcedata/paper/ added: open-access PDF of the paper (licence {paper["licence"]}, see paper/LICENSE.txt).')
+        entry.append(f'  - the optional paper annex added: open-access PDF of the paper (licence {paper["licence"]}, see paper/LICENSE.txt).')
     if rep['qc']:
         entry.append(f'  - code/qc/ added: {qc_line}.')
     entry.append('  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: '
@@ -840,23 +840,23 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                  f'({rep["sourcedata_files"]} files, {rep["excluded"]} left out).']
         if len(old - now):
             entry.append(f'  - {len(old - now)} files no longer listed (see EXCLUDED.tsv).')
-        if paper.get('decision') == 'included' and show(tree, base, f'sourcedata/paper/{paper["pdf"]}') is None:
-            entry.append(f'  - sourcedata/paper/ added: open-access PDF of the paper (licence {paper["licence"]}, see paper/LICENSE.txt).')
+        if paper.get('decision') == 'included' and show(tree, base, f'the optional paper annex{paper["pdf"]}') is None:
+            entry.append(f'  - the optional paper annex added: open-access PDF of the paper (licence {paper["licence"]}, see paper/LICENSE.txt).')
         entry.append('  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.')
         if rep.get('name_changed'):
             entry.append(f'  - Name changed to "{rep["name_changed"][1]}" (was "{rep["name_changed"][0]}").')
-        if show(tree, base, 'code/review/conv_subject_map.tsv') is not None and os.path.exists(f'{cd}/subject_map.tsv'):
-            entry.append('  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).')
+        if show(tree, base, 'code/review/conv_participant crosswalk (omitted)') is not None and os.path.exists(f'{cd}/participant crosswalk (omitted)'):
+            entry.append('  - code/review/conv_participant crosswalk (omitted) moved to sourcedata/participant crosswalk (omitted) (participant-code mapping only in sourcedata).')
         if files_tree:
             entry.append('  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that '
                          'named release participant codes removed from code/ (the source-code to label mapping is kept only in '
-                         'sourcedata/subject_map.tsv).')
+                         'sourcedata/participant crosswalk (omitted)).')
         if not rep.get('amend_readded') and not rep.get('amend_removed'):
             entry[1] = f'  - sourcedata/{srcname}/ unchanged ({rep["sourcedata_files"]} files).'
     if changes:
         ch_new = '\n'.join(entry) + '\n\n' + changes.lstrip('\n')
     else:
-        ch_new = '\n'.join(entry) + '\n\n1.0.0\n  - Initial private NEMAR copy.\n'
+        ch_new = '\n'.join(entry) + '\n\n1.0.0\n  - Initial NEMAR deposit.\n'
     wfile(files_dir, 'CHANGES', ch_new)
     add = ['', '## Source data, code and quality checks (version ' + new + ')', '',
            f'- sourcedata/{srcname}/: the original release files exactly as downloaded (see sourcedata/README for origin, '
@@ -865,7 +865,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
            '- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.',
            f'- code/qc/: {qc_line or "not available"}.']
     if paper.get('decision') == 'included':
-        add.append(f'- sourcedata/paper/{paper["pdf"]}: open-access PDF of the paper ({paper["licence"]}).')
+        add.append(f'- the optional paper annex{paper["pdf"]}: open-access PDF of the paper ({paper["licence"]}).')
     elif paper.get('paper_doi'):
         add.append(f'- Paper (not included as PDF: licence/availability): https://doi.org/{paper["paper_doi"]}')
     marker = '## Source data, code and quality checks'
@@ -1086,8 +1086,8 @@ def commit(pid, stage, tree, base, message):
         if (a.st_dev, a.st_ino, a.st_size) != (b.st_dev, b.st_ino, b.st_size) or b.st_size != size:
             raise SystemExit(f'hardlink check failed: {key}')
         linked += 1
-    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'Bruno Aristimunha',
-           'GIT_AUTHOR_EMAIL': 'CONTACT_EMAIL', 'GIT_COMMITTER_NAME': 'Bruno Aristimunha',
+    env = {'GIT_INDEX_FILE': os.path.join(stage, 'index.tmp'), 'GIT_AUTHOR_NAME': 'the dataset maintainer',
+           'GIT_AUTHOR_EMAIL': 'CONTACT_EMAIL', 'GIT_COMMITTER_NAME': 'the dataset maintainer',
            'GIT_COMMITTER_EMAIL': 'CONTACT_EMAIL'}
     if os.path.exists(env['GIT_INDEX_FILE']):
         os.remove(env['GIT_INDEX_FILE'])
@@ -1143,7 +1143,7 @@ def main(argv=None):
         rep = json.load(open(os.path.join(a.stage, 'report.json')))
         msg = a.message or (f'{rep["version_to"]}: add sourcedata/ (original release, {rep["sourcedata_files"]} files), code/ '
                             f'(conversion code {rep["converter_commit"]}, review, gate), code/qc/ (units, channels)'
-                            + (', sourcedata/paper/ (OA PDF)' if rep['paper'].get('decision') == 'included' else ''))
+                            + (', the optional paper annex (OA PDF)' if rep['paper'].get('decision') == 'included' else ''))
         r = commit(a.id, a.stage, a.tree, a.base, msg)
         with open(os.path.join(a.stage, 'commit.json'), 'w') as fh:
             json.dump(r, fh, indent=1)
