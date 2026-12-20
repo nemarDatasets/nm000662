@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping",
-  "description": "A BIDS-NIRS conversion of the LeoCad experiment, containing continuous-wave fNIRS recordings from 28 participants performing design tasks with physical and digital CAD prototyping. Data were acquired on a NIRx system with 56 channels at two wavelengths and a 10.1725 Hz sampling rate. The release preserves all raw recordings from the public OSF deposit and includes quality-control and montage derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system (56 channels, two wavelengths, 10.1725 Hz) while participants completed design tasks using physical and digital prototyping. Recordings were converted to SNIRF without filtering, resampling, or rescaling. Ethical approval was obtained from the University of Bristol Research Ethics Committee (reference 14498).",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 28 participants performing design tasks with physical and digital CAD prototyping (LeoCad experiment). Each recording has 56 channels at two wavelengths, sampled at 10.1725 Hz, with event files for the design task. The release is derived from the public OSF deposit and accompanies a study comparing brain activity between physical and digital prototyping in open and constrained design tasks.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 56 channels at two wavelengths and a 10.1725 Hz sampling rate while participants carried out design tasks with physical and digital CAD prototyping. Raw recordings were converted to BIDS-NIRS (SNIRF) without filtering, resampling, or rescaling, and acquisition dates were coarsened to year-only precision.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "computer-aided design"
-    },
-    {
       "term": "prototyping"
     },
     {
-      "term": "engineering design"
+      "term": "computer-aided design"
+    },
+    {
+      "term": "design cognition"
     },
     {
       "term": "SNIRF"
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cc1d1a7fbf4df29e8831a9a83c6cd7b0377c1a03509f4b09264b75a679c2432b"
+  "source_hash": "e1ee9b2322c94f8f2eb86df7a00fff7ca2e6be50ac21e01437913a77e1a44bdb"
 }
