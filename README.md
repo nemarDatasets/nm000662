@@ -20,7 +20,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Participants**: 28 (`participants.tsv` columns: `participant_id`)
 - **Participant count reconciliation**: The upstream OSF archive deposits 28 raw fNIRS participant recordings (all 28 converted here), whereas the OSF summary and DESIGN 2024 paper analyse N=25 to N=27 subsets after quality exclusions.
 - **SNIRF recordings**: 28 files (`23.50` hours total)
-- **BIDS task labels**: `task-design` (28 recordings; event files are present)
+- **BIDS task labels**: `task-design` (28 recordings; `*_events.tsv` is present for 27 of 28 participants, excluding `sub-p003`)
 - **Channels per recording**: 56 optical channels (2 wavelengths)
 - **Sampling frequency**: 10.17 Hz (10.1725 Hz)
 - **Header acquisition dates**: year-only precision (no day-level acquisition dates are retained)
@@ -28,7 +28,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Licence and ethics
 
 - **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
-- **Ethics**: Approved by the University of Bristol Research Ethics Committee (reference 14498; verbatim quote from Goudswaard et al. 2024, Proceedings of the Design Society).
+- **Ethics**: Ethical approval for the study was obtained from University of Bristol Research Ethics Committee, reference 14498 (see Goudswaard et al., 2024, Proceedings of the Design Society, https://doi.org/10.1017/pds.2024.97).
 
 ## Quality-control derivatives
 
@@ -41,8 +41,8 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 ## Directory layout
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-design_events.json`, `README`, `CHANGES`, and `LICENSE`
-- `sub-p001/` through `sub-p028/`, each containing one `nirs/` directory with SNIRF, sidecar JSON, channels, events, optodes, and coordinate-system files
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `task-design_events.json`, `README.md`, `CHANGES`, and `LICENSE`
+- `sub-p001/` through `sub-p028/`, each containing one `nirs/` directory with SNIRF, sidecar JSON, channels, optodes, coordinate-system files, and (for 27 of 28 participants, excluding `sub-p003`) `*_events.tsv`
 - `code/`, containing conversion, processing, QC, review, and provenance scripts and reports
 - `derivatives/neuralreport/`, containing the QC report and its metadata
 - `derivatives/fnirs-montage/`, containing montage metadata and per-subject optode coordinates
