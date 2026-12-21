@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
-  "description": "A BIDS-NIRS (SNIRF) release of the LeoCad experiment, containing continuous-wave fNIRS recordings from 28 participants performing design tasks. The study investigates differences in brain activity between physical and digital prototyping in open and constrained design tasks. Recordings have 56 channels at two wavelengths, sampled at about 10.17 Hz, with event files included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 56 optical channels at two wavelengths and a sampling frequency of 10.17 Hz while participants performed a design task. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling. Ethical approval was granted by the University of Bristol Research Ethics Committee.",
+  "description": "A BIDS-NIRS release of the LeoCad experiment, containing continuous-wave fNIRS recordings from 28 participants performing design tasks. The recordings cover 56 optical channels at two wavelengths, sampled at about 10.17 Hz. The study investigated differences in brain activity between physical and digital prototyping in open and constrained design tasks.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 56 channels at two wavelengths and a sampling frequency of about 10.17 Hz during a design task. Event onsets and durations were converted to BIDS-NIRS SNIRF without filtering or resampling. Acquisition dates were coarsened to year-only precision.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "design cognition"
@@ -34,10 +37,7 @@
       "term": "prototyping"
     },
     {
-      "term": "SNIRF"
-    },
-    {
-      "term": "BIDS"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a911b4348e0b351c584f35b033f27cebf9bd6d55998152e8725900996534af34"
+  "source_hash": "d6a90c7491f1c0363d38e061dd4b34eaf25d799a3a9f297578dbc65565326b08"
 }
