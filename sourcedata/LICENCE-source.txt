@@ -1,5 +1,0 @@
-Licence of the original release (osf:yjr62) as stated by the source: CC-BY-4.0
-Licence URL: https://creativecommons.org/licenses/by/4.0/legalcode
-Licence statement source: DataCite rightsList
-Redistribution (census reading of the licence): open
-This NEMAR deposit contains only the source-licence notice in this directory. It is not a publication or redistribution of the upstream release; obtain the source data from the original repository.

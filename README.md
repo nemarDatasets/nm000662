@@ -1,5 +1,7 @@
 # LeoCad experiment (Steinert et al., 2023) (osf:yjr62)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Overview and scope of this NEMAR deposit
 
 This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62/). It contains all 28 raw fNIRS participant recordings with the `task-design` label, 56 channels per recording across two wavelengths, and a sampling frequency of 10.17 Hz (10.1725 Hz). Acquisition dates are coarsened to year-only precision. The upstream archives, analysis files, and participant crosswalk are omitted from this checkout; `sourcedata/` contains only its provenance README and source-licence notice.
