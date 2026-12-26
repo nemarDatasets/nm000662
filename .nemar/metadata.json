@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment (Human fNIRS CAD Prototyping Dataset)",
-  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 28 participants performing structured design tasks in the LeoCad experiment. Tasks crossed open versus constrained design briefs with physical versus digital (CAD) prototyping. Recordings have 56 channels at 760 and 850 nm, sampled at about 10.17 Hz, and include event markers for most participants.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 28 source-detector pairs at two wavelengths (760 and 850 nm) at 10.17 Hz. Participants completed four design conditions: open physical, constrained physical, open digital and constrained digital prototyping. Data were converted to SNIRF without filtering or resampling.",
+  "title": "LeoCad experiment",
+  "description": "Continuous-wave fNIRS recordings from 28 participants performing structured design tasks in the LeoCad experiment, comparing open and constrained design tasks carried out with physical and digital prototyping. Data were acquired with a NIRx system (56 channels, 760 and 850 nm, about 10.17 Hz) and converted to BIDS-NIRS (SNIRF) with event markers and optode coordinates. The release is derived from the public OSF project and is intended for studying brain activity during design activities.",
+  "methods_description": "Recordings were made with a NIRx continuous-wave fNIRS system (28 source-detector pairs, 56 channels at 760 and 850 nm, sampling rate 10.1725 Hz). Participants completed four design task conditions: open physical, constrained physical, open digital, and constrained digital prototyping. Event markers label the conditions. Ethical approval was obtained from the University of Bristol Research Ethics Committee, and participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,16 +27,17 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "design prototyping"
+      "term": "design cognition"
+    },
+    {
+      "term": "prototyping"
     },
     {
       "term": "computer-aided design"
-    },
-    {
-      "term": "prefrontal cortex"
     },
     {
       "term": "BIDS-NIRS"
@@ -83,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cf09d6de8b18871d3b6636fc28ba70fc5a2104fe111bfa91a564171297e6f46c"
+  "source_hash": "2841812719db12f74b38cd1ad1f747832cc491b8f3bd92ee7dea58e7c2c9df68"
 }
