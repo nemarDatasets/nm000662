@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
-  "description": "Continuous-wave fNIRS recordings from the LeoCad experiment, which compares brain activity during physical and digital prototyping in open and constrained design tasks. The BIDS-NIRS release contains 28 SNIRF recordings with 56 channels at two wavelengths (760 and 850 nm), sampled at about 10.17 Hz, with event markers for the four task conditions. It is a curated conversion of the public OSF deposit.",
-  "methods_description": "Recordings were acquired with a NIRx continuous-wave fNIRS system (56 channels from 28 source-detector pairs at 760 and 850 nm, 10.1725 Hz). Participants completed open and constrained design tasks using physical and digital prototyping. Ethical approval was obtained from the University of Bristol Research Ethics Committee, and data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from the LeoCad experiment, in which participants completed open and constrained design tasks using physical and digital prototyping. The BIDS-NIRS release contains 28 SNIRF recordings with 56 channels at two wavelengths (760 and 850 nm), sampled at about 10.17 Hz, with event markers for the four prototyping conditions. It supports investigation of differences in brain activity between physical and digital prototyping.",
+  "methods_description": "Recordings were acquired with a NIRx continuous-wave fNIRS system (28 source-detector pairs, 760 and 850 nm, 10.1725 Hz). Participants performed open and constrained design tasks with physical and digital prototyping, marked by four event types. Data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "prototyping"
     },
     {
-      "term": "design cognition"
+      "term": "design tasks"
     },
     {
       "term": "engineering design"
@@ -70,7 +70,7 @@
     "nirs"
   ],
   "sizes": [
-    "6.12 GB (280 files)"
+    "7.14 GB (308 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "dbca9df8758f1907b3b998897da12fba6e537db073bf997fcaee81bdb9bcf784"
+  "source_hash": "b6044a2af07852d1f8922447c81ed25ac24685d1e7d64ee155175ee73be55260"
 }
