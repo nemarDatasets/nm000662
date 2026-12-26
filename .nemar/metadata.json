@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
-  "description": "Continuous-wave fNIRS recordings from 28 participants performing design tasks, converted to BIDS-NIRS (SNIRF) from the OSF LeoCad experiment. Participants carried out open and constrained design tasks using physical and digital prototyping, enabling comparison of prefrontal brain activity across prototyping conditions. Each recording has 56 channels (28 source-detector pairs at 760 and 850 nm) sampled at about 10.17 Hz, with event markers for the four task conditions.",
-  "methods_description": "fNIRS data were acquired with 28 source-detector pairs at two wavelengths (760 nm and 850 nm) and a sampling rate of about 10.17 Hz. Participants completed four design tasks: open physical, constrained physical, open digital, and constrained digital prototyping. Stimulus markers were recorded as events. Data were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 28 participants performing design tasks with physical and digital prototyping under open and constrained conditions (LeoCad experiment). Data were recorded with 56 channels (28 source-detector pairs at 760 and 850 nm) at about 10.17 Hz and are organized in BIDS-NIRS (SNIRF) format with event markers for four prototyping conditions. The release is derived from the public OSF project and includes quality-control and optode montage derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 28 source-detector pairs measured at 760 nm and 850 nm, sampled at 10.1725 Hz, while participants carried out design tasks. Trial types were open physical, constrained physical, open digital, and constrained digital prototyping. Ethical approval was obtained from the University of Bristol Research Ethics Committee, and participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,16 +25,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
-      "term": "design cognition"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "prototyping"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "design tasks"
+    },
+    {
+      "term": "engineering design"
     },
     {
       "term": "BIDS-NIRS"
@@ -81,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9a5d47c6d00f3cbf1a66099d73fc23c2d2c1b5419b5b133641377392ff1d1109"
+  "source_hash": "d7f8258cd8ef2d2fd4d96ca621da16066df105cc9ac19fde21fdfdb73675d447"
 }
