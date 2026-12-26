@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62). It contains all 28 raw fNIRS recordings, one per subject label, with the `task-design` label, 56 channels per recording across two wavelengths, and a sampling frequency of 10.17 Hz (10.1725 Hz). Acquisition dates are coarsened to year-only precision. The upstream project also holds analysis and experiment-code folders; these, and the original archive files, are not included here and there is no `sourcedata/` directory.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62). It contains all 28 raw fNIRS recordings, one per subject label, with the `task-design` label, 56 channels per recording across two wavelengths, and a sampling frequency of 10.17 Hz (10.1725 Hz). All acquisition dates and times are replaced with the fixed placeholder `1985-01-01` / `00:00:00` (no original recording year, month, date, or time is retained). The upstream project also holds analysis and experiment-code folders; these, and the original archive files, are not included here and there is no `sourcedata/` directory.
 
 ## Source
 
@@ -25,7 +25,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **BIDS task labels**: `task-design` (28 recordings; `*_events.tsv` is present for 27 of 28 subject labels, excluding `sub-p003`)
 - **Channels per recording**: 56 (28 source-detector pairs, each measured at 760 nm and 850 nm)
 - **Sampling frequency**: 10.17 Hz (10.1725 Hz)
-- **Header acquisition dates**: year-only precision (no day-level acquisition dates are retained)
+- **Header acquisition dates**: replaced with fixed placeholder `1985-01-01` / `00:00:00` across all 28 SNIRF files (no original recording year, month, date, or time is retained)
 
 ## Licence and ethics
 
