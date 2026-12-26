@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 28 participants performing structured design tasks in the LeoCad experiment. The tasks compared open and constrained design problems carried out with physical and digital prototyping. Data are provided in BIDS-NIRS (SNIRF) format with 56 channels at two wavelengths (760 and 850 nm), sampled at about 10.17 Hz, plus event markers and quality-control derivatives.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 28 source-detector pairs at 760 nm and 850 nm, sampled at 10.17 Hz. Participants completed four design conditions: open physical, constrained physical, open digital and constrained digital prototyping. Data were converted to BIDS-NIRS SNIRF without filtering, resampling or rescaling.",
+  "title": "LeoCad experiment (Human fNIRS CAD Prototyping Dataset)",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 28 participants performing structured design tasks in the LeoCad experiment. Tasks crossed open versus constrained design briefs with physical versus digital (CAD) prototyping. Recordings have 56 channels at 760 and 850 nm, sampled at about 10.17 Hz, and include event markers for most participants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 28 source-detector pairs at two wavelengths (760 and 850 nm) at 10.17 Hz. Participants completed four design conditions: open physical, constrained physical, open digital and constrained digital prototyping. Data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "design cognition"
+      "term": "design prototyping"
     },
     {
-      "term": "prototyping"
+      "term": "computer-aided design"
     },
     {
       "term": "prefrontal cortex"
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "04c064900503a95cbd6c60153ebf23c991b46137a7130e9166b809d1d99fa5f4"
+  "source_hash": "cf09d6de8b18871d3b6636fc28ba70fc5a2104fe111bfa91a564171297e6f46c"
 }
