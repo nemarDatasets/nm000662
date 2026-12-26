@@ -51,4 +51,4 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 ## Experiment summary
 
-Human fNIRS recordings acquired during the LeoCad computer-aided design experiment (Steinert et al., 2023; Goudswaard et al., 2024, doi:10.1017/pds.2024.97). Continuous-wave prefrontal/cortical fNIRS data were recorded across participants performing structured design tasks; see the referenced publication and OSF deposit (https://doi.org/10.17605/osf.io/yjr62) for full task procedure, block timing, device specifications, and optode placement.
+Human continuous-wave fNIRS recordings (28 participants, 28 SNIRF recordings, SamplingFrequency=10.1725 Hz, Manufacturer=NIRx Medizintechnik GmbH) acquired during the LeoCad computer-aided design experiment (Steinert et al., 2023; Goudswaard et al., 2024, doi:10.1017/pds.2024.97). Participants completed structured CAD and prototyping design tasks; event markers and optode coordinates are preserved in each subject directory.

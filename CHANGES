@@ -1,3 +1,6 @@
+1.0.24	2026-12-26
+	- Restored exact upstream Name (LeoCad experiment) and added concrete participant, recording, sampling rate, and manufacturer details to README.md Experiment summary.
+
 1.0.23	2026-12-26
 	- Expanded dataset Name to include modality and paradigm alongside the upstream title (LeoCad experiment).
 
