@@ -1,3 +1,6 @@
+1.0.23	2026-12-26
+	- Expanded dataset Name to include modality and paradigm alongside the upstream title (LeoCad experiment).
+
 1.0.22	2026-12-26
 	- Added Experiment summary section in README.md referencing the publication and OSF deposit for task procedure, block timing, device, and optode placement.
 
