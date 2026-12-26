@@ -1,3 +1,6 @@
+1.0.22	2026-12-26
+	- Added Experiment summary section in README.md referencing the publication and OSF deposit for task procedure, block timing, device, and optode placement.
+
 1.0.21	2026-12-26
 	- Removed internal code/paper_match/ directory and condensed CHANGES history for readability.
 

@@ -48,3 +48,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - `code/`, containing conversion, processing, QC, review, and provenance scripts and reports
 - `derivatives/neuralreport/`, containing the QC report and its metadata
 - `derivatives/fnirs-montage/`, containing montage metadata and per-subject optode coordinates
+
+## Experiment summary
+
+Human fNIRS recordings acquired during the LeoCad computer-aided design experiment (Steinert et al., 2023; Goudswaard et al., 2024, doi:10.1017/pds.2024.97). Continuous-wave prefrontal/cortical fNIRS data were recorded across participants performing structured design tasks; see the referenced publication and OSF deposit (https://doi.org/10.17605/osf.io/yjr62) for full task procedure, block timing, device specifications, and optode placement.
