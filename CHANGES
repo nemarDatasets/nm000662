@@ -1,3 +1,6 @@
+1.0.25	2026-12-26
+	- Aligned dataset Name with README H1 (LeoCad experiment (Steinert et al., 2023) (osf:yjr62)).
+
 1.0.24	2026-12-26
 	- Restored exact upstream Name (LeoCad experiment) and added concrete participant, recording, sampling rate, and manufacturer details to README.md Experiment summary.
 
