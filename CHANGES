@@ -1,3 +1,9 @@
+1.0.20	2026-12-26
+  - README.md: removed statements about the absent sourcedata/ directory, corrected the participant count reconciliation against the study paper, and listed recordings with missing event markers.
+  - dataset_description.json: SourceDatasets Version set to 2024-02-12 to agree with README.md; OSF URL in canonical form.
+  - *_nirs.json: TaskName set to design to match the task label; ManufacturersModelName NIRSport2 added from the study paper.
+  - code/ and derivatives/fnirs-montage/README.md: removed references to unrelated repositories and internal wording.
+
 1.0.19	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Renamed README to README.md, documented that *_events.tsv is present for 27 of 28 participants (excluding sub-p003), clarified ethics attribution wording, and bumped Version.
