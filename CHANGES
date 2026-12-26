@@ -1,4 +1,7 @@
 1.0.29	2026-12-26
+	- Clarified in README.md that upstream OSF yjr62 provides 28 de-identified recording IDs (P01-P28) without a repeat-participant key, preserved 1-to-1 as sub-p001 to sub-p028.
+
+1.0.29	2026-12-26
 	- Restored the OSF title LeoCad experiment (10.17605/osf.io/yjr62, snapshot 2024-02-12).
 	- Documented the omitted test capture, retained incomplete recordings, analysis exclusions and omitted native files.
 	- Clarified marker durations and condition codes, reported channel variability for four noisy recordings and refreshed NeuralReport.
