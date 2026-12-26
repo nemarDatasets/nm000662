@@ -1,3 +1,6 @@
+1.0.32	2026-12-26
+	- Restored Name and README H1 to LeoCad experiment (Steinert et al., 2023) (osf:yjr62) (>=25 chars).
+
 1.0.31	2026-12-26
 	- Consolidated duplicate release entries and corrected the description of the native subject codes. The sequential labels originate in the conversion.
 
