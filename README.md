@@ -2,7 +2,7 @@
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62). It contains all 28 raw fNIRS participant recordings with the `task-design` label, 56 channels per recording across two wavelengths, and a sampling frequency of 10.17 Hz (10.1725 Hz). Acquisition dates are coarsened to year-only precision. The upstream project also holds analysis and experiment-code folders; these, and the original archive files, are not included here and there is no `sourcedata/` directory.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "LeoCad experiment" (`10.17605/osf.io/yjr62`, Version `2024-02-12`, https://osf.io/yjr62). It contains all 28 raw fNIRS recordings, one per subject label, with the `task-design` label, 56 channels per recording across two wavelengths, and a sampling frequency of 10.17 Hz (10.1725 Hz). Acquisition dates are coarsened to year-only precision. The upstream project also holds analysis and experiment-code folders; these, and the original archive files, are not included here and there is no `sourcedata/` directory.
 
 ## Source
 
@@ -17,12 +17,12 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Dataset summary (measured at HEAD)
 
 - **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 28 (`participants.tsv` columns: `participant_id`)
-- **Participant count reconciliation**: The upstream project deposits 28 raw fNIRS recordings, and all 28 are converted here. The DESIGN 2024 paper reports that 27 participants underwent the procedure and that 25 were analysed, after two were discarded for technical errors (one aborted session, one recording with missing stimulus triggers). Neither the paper nor the upstream description explains the difference between 27 participants and 28 recordings, or says which recordings were left out of the analysis.
-- **Incomplete recordings**: `sub-p003` is about 6 minutes long and has no stimulus markers, so it has no `*_events.tsv`. `sub-p005` (4 markers), `sub-p017` (7) and `sub-p021` (6) have fewer than the 8 markers found in every other recording.
+- **Subject labels**: 28 (`participants.tsv` columns: `participant_id`), one per upstream recording. This is a count of recordings, not a confirmed count of 28 distinct people (see the next item)
+- **Participant count reconciliation**: The upstream project deposits 28 raw fNIRS recordings, and all 28 are converted here. The DESIGN 2024 paper reports that 27 participants underwent the procedure and that 25 were analysed, after two were discarded for technical errors (one aborted session, one recording with missing stimulus triggers). Neither the paper nor the upstream description explains the difference between 27 participants and 28 recordings, or says which recordings were left out of the analysis. It is therefore not known whether one person contributed two recordings.
+- **Incomplete recordings**: `sub-p003` is about 6 minutes long and has no stimulus markers, so it has no `*_events.tsv`. `sub-p005` (3 markers), `sub-p017` (7) and `sub-p021` (6) have fewer than the 8 markers found in every other recording.
 - **Event labels** (`trial_type`): `1` open physical, `2` constrained physical, `3` open digital, `4` constrained digital prototyping
 - **SNIRF recordings**: 28 files (`23.50` hours total)
-- **BIDS task labels**: `task-design` (28 recordings; `*_events.tsv` is present for 27 of 28 participants, excluding `sub-p003`)
+- **BIDS task labels**: `task-design` (28 recordings; `*_events.tsv` is present for 27 of 28 subject labels, excluding `sub-p003`)
 - **Channels per recording**: 56 (28 source-detector pairs, each measured at 760 nm and 850 nm)
 - **Sampling frequency**: 10.17 Hz (10.1725 Hz)
 - **Header acquisition dates**: year-only precision (no day-level acquisition dates are retained)
@@ -44,11 +44,11 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Directory layout
 
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `task-design_events.json`, `README.md`, `CHANGES`, and `LICENSE`
-- `sub-p001/` through `sub-p028/`, each containing one `nirs/` directory with SNIRF, sidecar JSON, channels, optodes, coordinate-system files, and (for 27 of 28 participants, excluding `sub-p003`) `*_events.tsv`
+- `sub-p001/` through `sub-p028/`, each containing one `nirs/` directory with SNIRF, sidecar JSON, channels, optodes, coordinate-system files, and (for 27 of 28 subject labels, excluding `sub-p003`) `*_events.tsv`
 - `code/`, containing conversion, processing, QC, review, and provenance scripts and reports
 - `derivatives/neuralreport/`, containing the QC report and its metadata
 - `derivatives/fnirs-montage/`, containing montage metadata and per-subject optode coordinates
 
 ## Experiment summary
 
-Human continuous-wave fNIRS recordings (28 participants, 28 SNIRF recordings, SamplingFrequency=10.1725 Hz, Manufacturer=NIRx Medizintechnik GmbH) acquired during the LeoCad computer-aided design experiment (Steinert et al., 2023; Goudswaard et al., 2024, doi:10.1017/pds.2024.97). Participants completed structured CAD and prototyping design tasks; event markers and optode coordinates are preserved in each subject directory.
+Human continuous-wave fNIRS recordings (28 SNIRF recordings under 28 subject labels, SamplingFrequency=10.1725 Hz, Manufacturer=NIRx Medizintechnik GmbH) acquired during the LeoCad experiment, which compares physical and digital prototyping (Steinert et al., 2023; Goudswaard et al., 2024, doi:10.1017/pds.2024.97). Participants completed open and constrained design tasks, each with physical and digital prototyping. Optode coordinates are present in every subject directory; event markers are present for every subject except `sub-p003`.

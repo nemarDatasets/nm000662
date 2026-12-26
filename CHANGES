@@ -1,3 +1,8 @@
+1.0.26	2026-12-26
+	- README.md: corrected the sub-p005 marker count from 4 to 3 to match its events table.
+	- README.md: described the 28 entries as subject labels, one per recording, because the paper reports 27 participants.
+	- README.md: stated that sub-p003 has no event markers and that the tasks cover physical and digital prototyping.
+
 1.0.25	2026-12-26
 	- Aligned dataset Name with README H1 (LeoCad experiment (Steinert et al., 2023) (osf:yjr62)).
 
