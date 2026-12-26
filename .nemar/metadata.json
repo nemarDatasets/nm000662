@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment",
-  "description": "Continuous-wave fNIRS recordings (28 recordings, about 23.5 hours) from a study comparing physical and digital prototyping. Participants designed Lego spaceships under open and constrained rules, using physical bricks and the LeoCad digital tool, while prefrontal activity was measured with a NIRx NIRSport2. The dataset is a BIDS-NIRS conversion of the public OSF release and includes event markers, montage information and quality notes.",
-  "methods_description": "Prefrontal cortex activity was recorded with a NIRx NIRSport2 at about 10.17 Hz. The montage has 8 sources and 15 detector labels across 28 source-detector pairs, 8 of them short-separation, at 760 and 850 nm, giving 56 channels. Event markers 1-4 encode the task (open or constrained) crossed with the tool (physical or digital). The data were converted from SNIRF files to BIDS-NIRS without filtering, resampling or rescaling.",
+  "description": "Raw continuous-wave fNIRS recordings (28 recordings, about 23.5 hours) from a study comparing physical and digital prototyping. Participants designed Lego spaceships under open and constrained rules using physical bricks and the LeoCad digital tool while prefrontal activity was measured. The data are provided in BIDS-NIRS format with events, quality notes, and a montage derivative.",
+  "methods_description": "Prefrontal cortex activity was recorded with a NIRx NIRSport2 at about 10.17 Hz using 760 and 850 nm wavelengths. The montage had 8 sources and 28 source-detector pairs, including 8 short-separation pairs, giving 56 channels. Event markers coded four conditions: open or constrained design rules, each with physical or digital tools.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,11 +25,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "prototyping"
     },
     {
@@ -39,7 +34,12 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "Lego"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "68525bb44753d5a632c18cd584542fbb0ce81be0272dcad8dea4d59dbbca1086"
+  "source_hash": "f018b975f03f1c545096111e84928231865a868c1f2032ccaa4bd5681c2d18bb"
 }
