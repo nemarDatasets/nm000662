@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
-  "description": "Continuous-wave fNIRS recordings from 28 participants performing structured design tasks in the LeoCad experiment, comparing physical and digital prototyping under open and constrained conditions. Data are provided in BIDS-NIRS (SNIRF) format with 56 channels at two wavelengths (760 and 850 nm), event markers, and optode coordinates. The deposit was converted from the public OSF release and includes automated quality-control derivatives.",
-  "methods_description": "fNIRS data were acquired with a NIRx continuous-wave system at about 10.17 Hz, using 28 source-detector pairs measured at 760 and 850 nm. Participants completed four design task conditions: open physical, constrained physical, open digital, and constrained digital prototyping. Event markers label each condition.",
+  "description": "Continuous-wave fNIRS recordings from the LeoCad experiment, which compares brain activity during physical and digital prototyping in open and constrained design tasks. The BIDS-NIRS release contains 28 SNIRF recordings with 56 channels at two wavelengths (760 and 850 nm), sampled at about 10.17 Hz, with event markers for the four task conditions. It is a curated conversion of the public OSF deposit.",
+  "methods_description": "Recordings were acquired with a NIRx continuous-wave fNIRS system (56 channels from 28 source-detector pairs at 760 and 850 nm, 10.1725 Hz). Participants completed open and constrained design tasks using physical and digital prototyping. Ethical approval was obtained from the University of Bristol Research Ethics Committee, and data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "design cognition"
-    },
-    {
       "term": "prototyping"
     },
     {
-      "term": "computer-aided design"
+      "term": "design cognition"
+    },
+    {
+      "term": "engineering design"
     },
     {
       "term": "BIDS-NIRS"
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ab3c3f58251afedfff24edda36335bbaf1fb690ec7631c274bc80eea6adbe842"
+  "source_hash": "dbca9df8758f1907b3b998897da12fba6e537db073bf997fcaee81bdb9bcf784"
 }
