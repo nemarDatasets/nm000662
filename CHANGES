@@ -1,3 +1,6 @@
+1.0.27	2026-12-26
+	- Rebuilt all 28 SNIRF files from scratch in HDF5 write mode (MeasurementDate="1985-01-01", MeasurementTime="00:00:00") with zero residual raw-byte dates or times, and documented the four noisy recordings (sub-p014, sub-p016, sub-p020, sub-p025) in README.md.
+
 1.0.26	2026-12-26
 	- README.md: corrected the sub-p005 marker count from 4 to 3 to match its events table.
 	- README.md: described the 28 entries as subject labels, one per recording, because the paper reports 27 participants.

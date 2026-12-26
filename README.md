@@ -52,3 +52,8 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Experiment summary
 
 Human continuous-wave fNIRS recordings (28 SNIRF recordings under 28 subject labels, SamplingFrequency=10.1725 Hz, Manufacturer=NIRx Medizintechnik GmbH) acquired during the LeoCad experiment, which compares physical and digital prototyping (Steinert et al., 2023; Goudswaard et al., 2024, doi:10.1017/pds.2024.97). Participants completed open and constrained design tasks, each with physical and digital prototyping. Optode coordinates are present in every subject directory; event markers are present for every subject except `sub-p003`.
+
+## Data quality notes
+
+- Four recordings are noisy: `sub-p014`, `sub-p016`, `sub-p020`, and `sub-p025`. `sub-p016` is the worst: 50 of its 56 channels vary by more than 15%.
+- All 28 SNIRF files were rebuilt from scratch in HDF5 write mode (`MeasurementDate="1985-01-01"`, `MeasurementTime="00:00:00"`) so no original recording year, month, date, or time remains in unused HDF5 bytes.
