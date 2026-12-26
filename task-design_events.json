@@ -4,11 +4,11 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Duration stored for the individual SNIRF marker. The study analysis derives task duration from the interval between paired markers.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "NIRx stimulus channel. Condition names follow the DESIGN2024 analysis script in the OSF project.",
     "Levels": {
       "1": "open design task, physical prototyping (open_phys)",
       "2": "constrained design task, physical prototyping (const_phys)",

@@ -1,3 +1,8 @@
+1.0.29	2026-12-26
+	- Restored the OSF title LeoCad experiment (10.17605/osf.io/yjr62, snapshot 2024-02-12).
+	- Documented the omitted test capture, retained incomplete recordings, analysis exclusions and omitted native files.
+	- Clarified marker durations and condition codes, reported channel variability for four noisy recordings and refreshed NeuralReport.
+
 1.0.28	2026-12-26
 	- Updated two stale year-only acquisition-date lines in README.md to state the fixed placeholder 1985-01-01 / 00:00:00 across all 28 SNIRF files.
 
@@ -25,60 +30,60 @@
 	- Removed internal code/paper_match/ directory and condensed CHANGES history for readability.
 
 1.0.20	2026-12-26
-  - README.md: removed statements about the absent sourcedata/ directory, corrected the participant count reconciliation against the study paper, and listed recordings with missing event markers.
-  - dataset_description.json: SourceDatasets Version set to 2024-02-12 to agree with README.md; OSF URL in canonical form.
-  - *_nirs.json: TaskName set to design to match the task label; ManufacturersModelName NIRSport2 added from the study paper.
-  - code/ and derivatives/fnirs-montage/README.md: removed references to unrelated repositories and internal wording.
+	- README.md: removed statements about the absent sourcedata/ directory, corrected the participant count reconciliation against the study paper, and listed recordings with missing event markers.
+	- dataset_description.json: SourceDatasets Version set to 2024-02-12 to agree with README.md; OSF URL in canonical form.
+	- *_nirs.json: TaskName set to design to match the task label; ManufacturersModelName NIRSport2 added from the study paper.
+	- code/ and derivatives/fnirs-montage/README.md: removed references to unrelated repositories and internal wording.
 
 1.0.19	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Renamed README to README.md, documented that *_events.tsv is present for 27 of 28 participants (excluding sub-p003), clarified ethics attribution wording, and bumped Version.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- Renamed README to README.md, documented that *_events.tsv is present for 27 of 28 participants (excluding sub-p003), clarified ethics attribution wording, and bumped Version.
 
 1.0.18	2026-12-20
-  - Aligned Name and H1 with upstream OSF title ('LeoCad experiment (Steinert et al., 2023) (osf:yjr62)'), added rounded 10.17 Hz sampling rate alongside 10.1725 Hz in README, and bumped Version.
+	- Used the expanded title for Name and H1 ('LeoCad experiment (Steinert et al., 2023) (osf:yjr62)'), added rounded 10.17 Hz sampling rate alongside 10.1725 Hz in README, and bumped Version.
 
 1.0.17	2026-12-20
-  - Sanitized code paths and internal workflow/person/agent references to neutral placeholders and wording.
-  - Replaced the abridged LICENSE with the official byte-exact NEMAR CC-BY-4.0 publication text.
-  - Corrected README task, layout, inventory, and omitted-source-path documentation; normalized CHANGES headers.
+	- Sanitized code paths and internal workflow/person/agent references to neutral placeholders and wording.
+	- Replaced the abridged LICENSE with the official byte-exact NEMAR CC-BY-4.0 publication text.
+	- Corrected README task, layout, inventory, and omitted-source-path documentation; normalized CHANGES headers.
 
 1.0.16	2026-12-12
-  - Name set to "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping" with matching README heading and .nemar/metadata.json title.
-  - Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/yjr62, Version 2024-02-12) and creator metadata.
-  - Quarantined and removed 232 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
-  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+	- Name set to "LeoCad experiment: fNIRS recordings during physical and digital CAD prototyping" with matching README heading and .nemar/metadata.json title.
+	- Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/yjr62, Version 2024-02-12) and creator metadata.
+	- Quarantined and removed 232 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+	- Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
 
 1.0.15	2026-12-01
-  - Enrichment: Name 'LeoCad experiment (Steinert et al., 2023)' -> author title.
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+	- Enrichment: Name 'LeoCad experiment (Steinert et al., 2023)' -> author title.
+	- Enrichment: deprivate GeneratedBy.
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: HowToAcknowledge citation.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14	2026-11-29
-  - Updated dataset title metadata in prior revision.
-  - Updated dataset title metadata in prior revision.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+	- Updated dataset title metadata in prior revision.
+	- Updated dataset title metadata in prior revision.
+	- Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-11-29
-  - Updated dataset title metadata in prior revision.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+	- Updated dataset title metadata in prior revision.
+	- Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
 1.0.12	2026-11-29
-  - the omitted upstream archive: rewritten; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
-  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+	- the omitted upstream archive: rewritten; 29 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
+	- Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
 1.0.11	2026-11-29
-  - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: the omitted upstream archive(1 sheet); the omitted upstream archive(1 sheet); the omitted upstream archive(1 sheet).
-  - Removed Apple Numbers/legacy Excel files with no text reader (analysis summaries of the upstream release): the omitted upstream archive; the omitted upstream archive; the omitted upstream archive; the omitted upstream archive
-  - the omitted upstream archive: rewritten; 3 spreadsheet entries replaced by .tsv text (xlsx) or removed (numbers/xls). Other entries unchanged.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+	- Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: the omitted upstream archive(1 sheet); the omitted upstream archive(1 sheet); the omitted upstream archive(1 sheet).
+	- Removed Apple Numbers/legacy Excel files with no text reader (analysis summaries of the upstream release): the omitted upstream archive; the omitted upstream archive; the omitted upstream archive; the omitted upstream archive
+	- the omitted upstream archive: rewritten; 3 spreadsheet entries replaced by .tsv text (xlsx) or removed (numbers/xls). Other entries unchanged.
+	- Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
 1.0.10	2026-11-29
-  - Updated dataset title metadata in prior revision.
-  - SNIRF metadata scrubbed in 28 BIDS recording(s): MeasurementDate set to 1 January of the recording year (57 tag(s) over tree and archives). Signal data unchanged.
+	- Updated dataset title metadata in prior revision.
+	- SNIRF metadata scrubbed in 28 BIDS recording(s): MeasurementDate set to 1 January of the recording year (57 tag(s) over tree and archives). Signal data unchanged.
 
 (Earlier historical entries summarized in repository history.)

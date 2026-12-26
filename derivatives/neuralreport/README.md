@@ -1,4 +1,4 @@
-# NeuralReport Quality Control — LeoCad experiment (Steinert et al., 2023) (osf:yjr62)
+# NeuralReport Quality Control & Feasibility Report
 
 Automated signal quality and feasibility summary for `LeoCad experiment`.
 
@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `LeoCad experiment`.
 - **Modality**: FNIRS
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study(fnirs)
-- **Subjects Analyzed**: 28
+- **Recording labels**: 28
 - **Recordings Loaded**: 28 / 28
 - **Total Recording Duration**: 23.5028 hours
 - **Sampling Frequencies (Hz)**: 10.1725

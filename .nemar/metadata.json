@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
+  "title": "LeoCad experiment",
   "description": "Continuous-wave fNIRS recordings from the LeoCad experiment, which compares brain activity during physical and digital prototyping in open and constrained design tasks. The release contains 28 SNIRF recordings (56 channels at 760 and 850 nm, 10.17 Hz) converted to BIDS-NIRS. Event markers label the four prototyping conditions.",
   "methods_description": "Recordings were acquired with a NIRx continuous-wave fNIRS system (28 source-detector pairs, 760 and 850 nm, sampling rate about 10.17 Hz). Participants completed open and constrained design tasks using physical and digital prototyping. Event markers code the four conditions. Ethical approval was obtained from the University of Bristol Research Ethics Committee.",
   "license": "CC-BY-4.0",
