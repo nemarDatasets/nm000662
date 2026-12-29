@@ -162,7 +162,7 @@ sub-p028
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label"
   }
 }
 
@@ -171,7 +171,7 @@ sub-p028
 ```
 # LeoCad experiment (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -191,7 +191,7 @@ This project concerns an fNIRS experiment investigating cognitive differences be
 - Recordings converted: 28 of 28 selected (snirf files in the release); subjects: 28; total duration: 23.503 h.
 - fNIRS recording files found by the census, by format: {'snirf': 28, 'nirs': 28, 'nirx': 28}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'csv': 70, 'log': 54, 'ldr': 53, 'psydat': 41, 'mat': 31, 'nirs': 29, 'wl1': 29, 'wl2': 29, 'roh': 29, 'hdr': 29, 'tri': 27, 'acc': 25, 'png': 18, 'tif': 12, 'xlsx': 4, 'numbers': 4, 'psyexp': 2, 'xls': 2, 'm': 1, 'ipynb': 1}. They stay available from the source repository.
-- PsychoPy logs (csv/psydat/log) and LeoCad model files (.ldr) are keyed by the source participant codes, which this copy replaces by p### labels; they remain available from the source repository.
+- PsychoPy logs (csv/psydat/log) and LeoCad model files (.ldr) are not included.
 - Tasks (BIDS task labels): design.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
@@ -205,11 +205,11 @@ This project concerns an fNIRS experiment investigating cognitive differences be
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate set to a placeholder, and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels are neutral codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 28 of 28 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 
 ## Optode positions
 
