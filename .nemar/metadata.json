@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "LeoCad experiment (Steinert et al., 2023) (osf:yjr62)",
-  "description": "Raw continuous-wave fNIRS recordings (28 recordings, 23.5 hours) from a study comparing physical and digital prototyping. Participants designed Lego spaceships under open and constrained rules, using physical bricks or the LeoCad software, while prefrontal activity was measured with a NIRx NIRSport2. The release is a BIDS-NIRS conversion of the OSF deposit, with event markers for the four task and tool conditions.",
-  "methods_description": "Prefrontal cortex activity was recorded with a NIRx NIRSport2 at about 10.17 Hz using 8 sources and 15 detector labels, forming 28 source-detector pairs (8 of them short channels) at 760 and 850 nm, for 56 channels per recording. Markers code open and constrained design tasks performed with physical or digital tools.",
+  "title": "LeoCad experiment: 28 fNIRS recordings during a Lego design task with physical bricks or digital software (Steinert et al., 2023) (osf:yjr62)",
+  "description": "Raw continuous-wave fNIRS recordings (28 sessions, about 23.5 hours) from a study comparing physical and digital prototyping. Participants designed Lego spaceships under open and constrained rules using physical bricks or the LeoCad software, while prefrontal activity was measured. The data are provided in BIDS-NIRS format with event markers and a montage derivative.",
+  "methods_description": "Prefrontal cortex activity was recorded with a NIRx NIRSport2 at about 10.17 Hz using 760 and 850 nm wavelengths, with 28 source-detector pairs including eight short channels. Event markers encode the task type (open or constrained) and the tool (physical or digital).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,19 +25,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "design cognition"
     },
     {
       "term": "prototyping"
     },
     {
-      "term": "design cognition"
-    },
-    {
       "term": "prefrontal cortex"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Lego"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -68,7 +70,7 @@
     "nirs"
   ],
   "sizes": [
-    "7.14 GB (308 files)"
+    "1.02 GB (29 files)"
   ],
   "formats": [
     ".html",
@@ -81,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "33b19fe3cfe1826341cef9c7d1cbd216e2690428a3298ff3bd84a21b761deb66"
+  "source_hash": "0b4fb774babcc77200fb73b6a7788883e33101234f4b67a53deeaf4b2bb3f365"
 }
