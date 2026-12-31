@@ -1,3 +1,6 @@
+1.0.33	2026-12-30
+	- Name and README title: added a description of the recordings to the title of the source. No recording, channel or event file changed.
+
 1.0.32	2026-12-26
 	- Wording on subject labels and source files; this history shortened (2026-12-28).
 	- Name and README title restored to LeoCad experiment (Steinert et al., 2023) (osf:yjr62).

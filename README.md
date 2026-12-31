@@ -1,4 +1,4 @@
-# LeoCad experiment (Steinert et al., 2023) (osf:yjr62)
+# LeoCad experiment: 28 fNIRS recordings during a Lego design task with physical bricks or digital software (Steinert et al., 2023) (osf:yjr62)
 
 This BIDS-NIRS release contains 28 raw continuous-wave fNIRS recordings (23.50 hours) from a study comparing physical and digital prototyping. In the `task-design` experiment, participants designed Lego spaceships under open and constrained rules using physical bricks and LeoCad.
 
